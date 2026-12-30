@@ -1,0 +1,21 @@
+{
+  "model_type": "minimax_h3_fl2va_pruned",
+  "num_inference_steps": 4,
+  "resolution": "864x480",
+  "force_fps": 24,
+  "seed": 8001,
+  "guidance_scale": 1,
+  "flow_shift": 12,
+  "skip_steps_cache_type": "",
+  "audio_prompt_type": "",
+  "activated_loras": [
+    "https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/main/loras/minimax_h3_pi_4step_lora_bf16.safetensors"
+  ],
+  "loras_multipliers": "1.0",
+  "config": "gguf_q4_k_m",
+  "video_length": "6s",
+  "prompt": "integrated_multimodal_description: Stylized 3D animated film, Pixar-style cinematic space scene, rich colors, soft volumetric sunlight, deep starfield, dust particles. EN: In outer space, a huge stylized cartoon Moon with soft grey craters and a subtle rim light glides along its orbit around a stylized cartoon Earth with deep blue oceans, swirling white clouds and green continents far behind it. Camera in a slow cinematic drift, wide orbital shot: the Moon in the foreground left, big and detailed, slowly crossing the frame from left to right while the Earth rotates gently in the background right, sunlight coming from the right creating a bright golden crescent on the Moon edge. [Shot 1] Slow continuous cinematic dolly around the Moon as it orbits the Earth, stars twinkling, tiny glowing dust particles drifting, a sense of endless falling motion. AT END: the Moon continues its graceful orbit, glowing rim light, Earth and stars steady.\noverall_soundscape: Soft deep space drone, faint twinkling shimmer, gentle whoosh as the Moon glides through the frame.\nnon_diegetic_music: N/A",
+  "_tag": "CANAL2_H3",
+  "_episodio": "teste-canal2 - Por que a Lua nao cai? (clipe wow)",
+  "_origem": "teste de formato curto 20s: cena 3D cartoon (Three.js) + 1 clipe H3 + narracao + musica"
+}

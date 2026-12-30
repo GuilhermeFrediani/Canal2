@@ -1,0 +1,43 @@
+{
+  "audio": {
+    "tts_s": 19.05,
+    "musica_s": 0.09,
+    "total_s": 19.14
+  },
+  "cena_3d": {
+    "frames_A": 210,
+    "segundos_A": 87.73,
+    "frames_B": 210,
+    "segundos_B": 77.63,
+    "total_segundos": 169.05
+  },
+  "h3": {
+    "wallclock_s": 265.1,
+    "efetivo_submit_ate_mp4_s": 221.3,
+    "total_processo_s": 244.9,
+    "inicio": "13:23:21",
+    "fim": "13:27:46",
+    "vram_reservada_max_mb": 3374.0,
+    "frames_gerados": 158,
+    "duracao_gerada_s": 6.683
+  },
+  "montagem": {
+    "seg_A": 1.69,
+    "seg_h3": 0.92,
+    "seg_B": 1.55,
+    "concat_audio_mux": 0.35,
+    "duracao_final_s": 20.033,
+    "tamanho_final_mb": 34.13,
+    "etapas_soma_s": 4.51
+  },
+  "parede": {
+    "audio_inicio_aprox": "13:22:32",
+    "h3_inicio": "13:23:21",
+    "h3_fim": "13:27:46",
+    "final_mp4_gravado": "13:31:26",
+    "audio_ate_final_s": 534.4,
+    "h3_inicio_ate_final_s": 490.9,
+    "soma_etapas_em_serie_s": 457.8,
+    "soma_etapas_em_serie_min": 7.6
+  }
+}

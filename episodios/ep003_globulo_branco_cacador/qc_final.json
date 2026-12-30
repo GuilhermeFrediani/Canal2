@@ -1,0 +1,43 @@
+{
+  "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\final.mp4",
+  "sha256": "7A10314277BAE896EC64E0BCD33F87ABD5E6F53412B1C813F056A1602AE3511D",
+  "ok": true,
+  "checks": {
+    "resolucao": true,
+    "fps": true,
+    "codec_video_h264": true,
+    "pix_fmt_yuv420p": true,
+    "frames": true,
+    "duracao_video": true,
+    "duracao_container": true,
+    "audio_presente": true,
+    "codec_audio_aac": true,
+    "audio_loudness_ok": true
+  },
+  "esperado": {
+    "largura": 1280,
+    "altura": 720,
+    "fps": 30,
+    "frames": 1257,
+    "tolerancia_frames": 1,
+    "duracao_video_s": 41.9
+  },
+  "medido": {
+    "largura": 1280,
+    "altura": 720,
+    "fps": 30.0,
+    "frames": 1257,
+    "duracao_video_s": 41.9,
+    "duracao_container_s": 41.9,
+    "tamanho_mb": 56.34,
+    "video_codec": "h264",
+    "video_profile": "High",
+    "pix_fmt": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "audio_mean_db": -20.9,
+    "audio_max_db": -4.3,
+    "bit_rate_kbps": 10757.8
+  }
+}

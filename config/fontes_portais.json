@@ -1,0 +1,72 @@
+{
+  "atualizado": "2026-12-29",
+  "nota": "Portais de descoberta (divulgacao de estudos revisados) e repositorios primarios. O feed serve para descobrir pautas; a afirmacao do roteiro deve ser conferida no artigo/fonte primaria e registrada em <episodio>/fontes.json.",
+  "feeds": [
+    {
+      "id": "sciencedaily",
+      "nome": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/rss/all.xml",
+      "tipo": "divulgacao",
+      "ativo": true,
+      "verificado_em": "2026-12-29",
+      "nota": "OK. O XML traz um comentario HTML invalido depois de </rss>; o leitor corta no fechamento da raiz."
+    },
+    {
+      "id": "physorg",
+      "nome": "Phys.org",
+      "url": "https://phys.org/rss-feed/",
+      "tipo": "divulgacao",
+      "ativo": true,
+      "verificado_em": "2026-12-29",
+      "nota": "OK (30 itens no teste)."
+    },
+    {
+      "id": "eurekalert",
+      "nome": "EurekAlert! (AAAS)",
+      "url": "https://www.eurekalert.org/rss.xml",
+      "tipo": "divulgacao",
+      "ativo": false,
+      "verificado_em": "2026-12-29",
+      "nota": "INDISPONIVEL em 29/12/2026: a URL retornou HTTP 404 e o site nao expoe mais links de RSS. Mantido desativado; usar a busca manual em https://www.eurekalert.org/news-releases/browse."
+    },
+    {
+      "id": "fapesp",
+      "nome": "Agencia FAPESP",
+      "url": "https://agencia.fapesp.br/rss/",
+      "tipo": "divulgacao",
+      "ativo": true,
+      "verificado_em": "2026-12-29",
+      "nota": "Feed valido (redireciona para /rss), porem retornou 0 itens em 29/12/2026; pode voltar a publicar."
+    },
+    {
+      "id": "nasa",
+      "nome": "NASA Breaking News",
+      "url": "https://www.nasa.gov/news-release/feed/",
+      "tipo": "oficial",
+      "ativo": true,
+      "verificado_em": "2026-12-29",
+      "nota": "OK (10 itens no teste)."
+    }
+  ],
+  "primarias": [
+    {
+      "id": "pubmed",
+      "nome": "PubMed / NCBI E-utilities",
+      "uso": "Validar se um dado de biologia/saude/astronomia-biologica veio de estudo indexado; buscar PMID, periodico, data e DOI.",
+      "esearch": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "esummary": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi"
+    },
+    {
+      "id": "owid",
+      "nome": "Our World in Data",
+      "uso": "Dados consolidados e series para saude global, energia, populacao e desenvolvimento (conferir sempre a fonte original citada na pagina).",
+      "url": "https://ourworldindata.org/"
+    },
+    {
+      "id": "doi",
+      "nome": "DOI.org / Crossref",
+      "uso": "Abrir o artigo primario pelo DOI e conferir titulo, autores, ano e revista.",
+      "url": "https://doi.org/"
+    }
+  ]
+}

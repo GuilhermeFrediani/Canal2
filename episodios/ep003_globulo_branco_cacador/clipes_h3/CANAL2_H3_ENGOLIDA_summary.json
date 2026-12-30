@@ -1,0 +1,13 @@
+{
+  "tag": "CANAL2_H3_ENGOLIDA",
+  "pid": 8856,
+  "success": true,
+  "generated_files": [
+    "C:\\pinokio\\api\\wan2gp-amd\\app\\outputs\\2026-12-30-13h30m41s_seed9302_integrated_multimodal_description Stylized 3D ani.mp4"
+  ],
+  "errors": [],
+  "cancelled": false,
+  "elapsed_total_s": 213.4,
+  "elapsed_submit_to_done_s": 204.0,
+  "finished_at": "2026-12-30T13:30:43"
+}

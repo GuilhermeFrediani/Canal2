@@ -1,0 +1,215 @@
+{
+  "episodio": "ep002",
+  "titulo": "E se a água dos seus oceanos não veio daqui? O segredo guardado nas rochas da Apollo",
+  "atualizado_em": "2026-12-29",
+  "nota": "Episódio longo de teste (~7 min). F1/F2 são os artigos primários (verificados via PubMed/Crossref, que trazem título, autores, revista, data e resumo oficial; o texto integral de PNAS e AGU bloqueia acesso automático — HTTP 403 — então os números foram conferidos nos resumos oficiais + portais de descoberta). F3-F5 são fontes institucionais/NASA conferidas por acesso direto hoje.",
+  "fontes": [
+    {
+      "id": "F1",
+      "titulo": "Constraints on the impactor flux to the Earth–Moon system from oxygen isotopes of the lunar regolith",
+      "autores": "Anthony M. Gargano; Justin I. Simon; Erick Cano; Karen Ziegler; Charles K. Shearer; James M. D. Day; Zachary Sharp",
+      "ano": 2026,
+      "veiculo": "Proceedings of the National Academy of Sciences (PNAS), vol. 123, nº 4",
+      "tipo": "artigo_primario",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41557800/",
+      "doi": "10.1073/pnas.2531796123",
+      "acessado_em": "2026-12-29",
+      "notas": "Verificado via PubMed (PMID 41557800) e Crossref (DOI resolve, publicado online 2026-01-20, print 2026-01-27). Resumo oficial: contaminante de impactadores = material tipo CM/ureilito parcialmente vaporizado, >= 1% em massa do regolito lunar; 'água entregue à Terra por material meteorítico nos últimos 4 bilhões de anos é apenas uma fração de um oceano'. PNAS bloqueia acesso direto (403)."
+    },
+    {
+      "id": "F2",
+      "titulo": "Endogenous, yet Exotic, Sulfur in the Lunar Mantle",
+      "autores": "J. W. Dottin III; S. B. Simon; C. K. Shearer; J. Benson; H. Fu; J. S. Boesenberg; B. Monteleone; the ANGSA Science Team",
+      "ano": 2025,
+      "veiculo": "Journal of Geophysical Research: Planets, vol. 130, nº 9",
+      "tipo": "artigo_primario",
+      "url": "https://doi.org/10.1029/2024JE008834",
+      "doi": "10.1029/2024JE008834",
+      "acessado_em": "2026-12-29",
+      "notas": "Verificado via Crossref (DOI resolve; publicado online 2025-09-10; JGR Planets 130(9), e2024JE008834; funding NASA). Resumo oficial: sulfetos no tubo de sondagem Apollo 17 73001/2 com delta34S de -4,1 a +1,5 e delta33S fortemente negativo (-2,8 a -0,1), mistura的 de ao menos 2 fontes no manto lunar; precursor gasoso processado fotoquimicamente OU remanescente do impactador formador da Lua. AGU/Wiley bloqueia acesso direto (403)."
+    },
+    {
+      "id": "F3",
+      "titulo": "Moon Facts — Earth's Moon",
+      "autores": "NASA Science",
+      "ano": null,
+      "veiculo": "NASA Science",
+      "tipo": "institucional",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Texto conferido hoje: 'Apollo astronauts brought back a total of 842 pounds (382 kilograms) of lunar rocks and soil'; distância média 384.400 km; raio da Lua ~1.740 km (< 1/3 da Terra); formação por colisão com corpo do tamanho de Marte; 382 kg é o TOTAL das missões Apollo (não só a Apollo 17)."
+    },
+    {
+      "id": "F4",
+      "titulo": "Earth Fact Sheet",
+      "autores": "David R. Williams, NSSDCA/NASA Goddard",
+      "ano": 2024,
+      "veiculo": "NASA Space Science Data Coordinated Archive",
+      "tipo": "dados_oficiais",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Tabela conferida hoje: raio volumétrico médio 6.371 km; massa da hidrosfera 1,4e21 kg ('Total mass of hydrosphere: 1.4 x 10^21 kg'; água ~1% da massa da atmosfera... na fato sheet: 'Water is highly variable, typically makes up about 1%' refere-se à atmosfera; o valor usado é 1,4e21 kg de hidrosfera)."
+    },
+    {
+      "id": "F7",
+      "titulo": "Identification of the giant impactor Theia in lunar rocks",
+      "autores": "Daniel Herwartz; Andreas Pack; Dawn Y. Sumner; Maximilian Gellissen; Klaus M. Kehm; Jürgen Gessen; Andreas Bischoff; Dominik C. Hezel",
+      "ano": 2014,
+      "veiculo": "Science, vol. 344, nº 6188",
+      "tipo": "artigo_primario",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24904162/",
+      "doi": "10.1126/science.1251117",
+      "acessado_em": "2026-12-29",
+      "notas": "Verificado via PubMed (PMID 24904162, publicado 2014-06-06). Título: 'Identification of the giant impactor Theia in lunar rocks'. É a fonte primária da teoria Theia citada no roteiro (virada)."
+    },
+    {
+      "id": "F5",
+      "titulo": "Decades-old Apollo Moon rocks are rewriting the story of Earth's oceans",
+      "autores": "University of New Mexico (divulgação de F1)",
+      "ano": 2026,
+      "veiculo": "ScienceDaily",
+      "tipo": "portal",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Portal de descoberta (29/12/2026). Números conferidos no texto: material de impactadores >= ~1% da massa do regolito; cenário extremo com flux 20x o da Lua e megaregolito profundo -> água entregue <= 'alguns poucos por cento de um oceano da Terra'; estimativas independentes: a Terra contém água equivalente a vários oceanos."
+    },
+    {
+      "id": "F6",
+      "titulo": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "autores": "Brown University (divulgação de F2)",
+      "ano": 2026,
+      "veiculo": "ScienceDaily",
+      "tipo": "portal",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Portal de descoberta (22/12/2026). Números conferidos no texto: Apollo 17 (1972, Gene Cernan e Harrison Schmitt) enterrou tubo duplo ~60 cm no solo em Taurus-Littrow; amostra selada em câmara de hélio (ANGSA); assinatura de enxofre-33 inesperadamente baixa; duas explicações: atmosfera lunar antiga (fotoquímica UV) OU vestígio de Theia."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "A1",
+      "afirmacao": "As missões Apollo trouxeram ao todo 382 kg (842 libras) de rochas e solo lunar.",
+      "valor": "382",
+      "unidade": "kg",
+      "cena_id": "gancho_3d",
+      "falas": ["g2"],
+      "fontes": ["F3"],
+      "status": "verificado",
+      "observacao": "F3: '842 pounds (382 kilograms)'. ATENÇÃO: é o total das missões Apollo, NÃO apenas a Apollo 17 — a fala não pode dizer 'a Apollo 17 trouxe 382 kg'."
+    },
+    {
+      "id": "A2",
+      "afirmacao": "A Apollo 17 (dezembro de 1972) traz amostras do Mar da Tranquilidade (Taurus-Littrow), incluindo um tubo de sondagem enterrado ~60 cm no solo, selado em câmara de hélio (ANGSA) e reaberto décadas depois.",
+      "valor": "60",
+      "unidade": "cm (profundidade do tubo)",
+      "cena_id": "contexto_3d",
+      "falas": ["c1", "c2"],
+      "fontes": ["F6", "F2"],
+      "status": "verificado",
+      "observacao": "F6: tubo duplo empurrado ~60 cm; selado em hélio; programa ANGSA. F2 (resumo Crossref): 'regolith particles from the recently opened Apollo 17 drive tube 73001/2'."
+    },
+    {
+      "id": "A3",
+      "afirmacao": "A hidrosfera (água) da Terra tem massa de cerca de 1,4 × 10²¹ kg.",
+      "valor": "1,4e21",
+      "unidade": "kg",
+      "cena_id": "contexto_3d",
+      "falas": ["c3"],
+      "fontes": ["F4"],
+      "status": "verificado",
+      "observacao": "F4: 'Total mass of hydrosphere: 1.4 x 10^21 kg'. Card do vídeo: '1,4 × 10²¹ kg' (evitar '1,335 × 10⁹ km³' — não está na fonte oficial conferida; usar apenas o valor da NASA)."
+    },
+    {
+      "id": "A4",
+      "afirmacao": "Material de impactadores (meteoritos) representa pelo menos ~1% da massa do regolito lunar.",
+      "valor": "1",
+      "unidade": "% em massa",
+      "cena_id": "mecanismo_1",
+      "falas": ["m1", "m2"],
+      "fontes": ["F1", "F5"],
+      "status": "verificado",
+      "observacao": "F1 (resumo): 'at least 1 wt% of the lunar regolith'; F5: 'at least approximately 1% of the reservoir's total mass'. Origem: meteoritos tipo CM ou ureilito, parcialmente vaporizados."
+    },
+    {
+      "id": "A5",
+      "afirmacao": "Mesmo no cenário mais generoso (Terra com ~20x o flux de impactadores da Lua e megaregolito muito fraturado), a água entregue por meteoritos nos últimos 4 bilhões de anos seria de no máximo alguns poucos por cento de um oceano.",
+      "valor": "alguns poucos",
+      "unidade": "% de um oceano",
+      "cena_id": "mecanismo_1",
+      "falas": ["m3"],
+      "fontes": ["F5", "F1"],
+      "status": "verificado",
+      "observacao": "F5: 'no more than a few percent of a single Earth ocean' (20x flux + megaregolito profundo); F1: 'only a fraction of an ocean's worth'. Card: '≤ alguns % de 1 oceano' — valor QUALITATIVO (não inventar número exato; o artigo não dá um % único)."
+    },
+    {
+      "id": "A6",
+      "afirmacao": "Estimativas independentes indicam que a Terra contém água equivalente a vários oceanos (ordem de grandeza).",
+      "valor": "vários",
+      "unidade": "massas de oceanos",
+      "cena_id": "mecanismo_1",
+      "falas": ["m4"],
+      "fontes": ["F5"],
+      "status": "verificado",
+      "observacao": "F5: 'Independent estimates indicate that Earth contains the equivalent of several ocean masses of water.' Usar apenas como ordem de grandeza ('vários oceanos'), sem número exato."
+    },
+    {
+      "id": "A7",
+      "afirmacao": "O enxofre em sulfetos do manto lunar (amostra Apollo 17 73001/2) tem delta33S fortemente negativo: de −2,8 a −0,1 (2σ), muito diferente do esperado para rochas telúricas.",
+      "valor": "-2,8 a -0,1",
+      "unidade": "delta33S (‰, 2σ)",
+      "cena_id": "mecanismo_2",
+      "falas": ["m5"],
+      "fontes": ["F2"],
+      "status": "verificado",
+      "observacao": "Resumo oficial Crossref de F2: 'Δ33S = −2.8 ± 0.48 to −0.1 ± 0.27 (2σ)'; delta34S −4,1 ± 0,35 a +1,5 ± 0,029. Fala deve simplificar ('muito abaixo do esperado'), card pode mostrar o intervalo."
+    },
+    {
+      "id": "A8",
+      "afirmacao": "Duas explicações para o enxofre exótico: (1) enxofre processado fotoquimicamente por UV numa atmosfera lunar antiga e transportado ao manto; (2) vestígio do impactador formador da Lua (Theia).",
+      "valor": "",
+      "unidade": "",
+      "cena_id": "virada_3d",
+      "falas": ["v2", "v3"],
+      "fontes": ["F2", "F6"],
+      "status": "verificado",
+      "observacao": "F2 (resumo): 'either the sulfur was delivered to the lunar mantle early... or it is a remnant of the giant Moon-forming impactor'; F6: mesma alternativa (atmosfera antiga x Theia). O roteiro NÃO deve afirmar que a teoria Theia foi confirmada — é uma das duas hipóteses."
+    },
+    {
+      "id": "A9",
+      "afirmacao": "A Lua provavelmente se formou há vários bilhões de anos após a colisão de um corpo do tamanho de Marte com a Terra (Theia).",
+      "valor": "",
+      "unidade": "",
+      "cena_id": "virada_3d",
+      "falas": ["v2"],
+      "fontes": ["F3", "F7"],
+      "status": "verificado",
+      "observacao": "F3: 'The Moon likely formed after a Mars-sized body collided with Earth several billion years ago'; detritos formaram a Lua. F7 é a fonte primária da teoria Theia. Não citar '4,5 bilhões' como número exato (não está na fonte conferida hoje; usar 'há bilhões de anos')."
+    },
+    {
+      "id": "A11",
+      "afirmacao": "A teoria do impactador Theia (planeta do tamanho de Marte que formou a Lua) tem identificação química proposta na literatura: assinaturas isotópicas de oxigênio e de outros elementos em rochas lunares apontam para Theia.",
+      "valor": "",
+      "unidade": "",
+      "cena_id": "virada_3d",
+      "falas": ["v2", "v3"],
+      "fontes": ["F7"],
+      "status": "a_revisar",
+      "observacao": "F7 (Herwartz et al., Science 2014, PMID 24904162) propõe a identificação de Theia em rochas lunares via isótopos de oxigênio. O roteiro só menciona Theia como hipótese (junto com a atmosfera antiga de F2/F6) — não afirmar que Theia foi confirmado. Conferir detalhes da identificação no texto completo se a fala mudar."
+    },
+    {
+      "id": "A10",
+      "afirmacao": "Estimativas independentes: a água entregue à Terra por meteoritos é apenas uma fração de um oceano — insuficiente para explicar a maioria dos oceanos.",
+      "valor": "fração",
+      "unidade": "de um oceano",
+      "cena_id": "conclusao_3d",
+      "falas": ["f1"],
+      "fontes": ["F1", "F5"],
+      "status": "verificado",
+      "observacao": "F1 resumo + F5. Fala final: 'a maioria da água dos oceanos não veio de meteoritos tardios' — sem número exato."
+    }
+  ]
+}

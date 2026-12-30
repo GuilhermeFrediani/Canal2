@@ -1,0 +1,56 @@
+{
+  "episodio": "<nome_do_episodio>",
+  "titulo": "<título do episódio>",
+  "atualizado_em": "2026-12-29",
+  "nota": "MODELO preenchido com fontes reais da NASA (podem ser validadas com 'py pipeline/fontes.py validar --arquivo docs/exemplos/fontes.json --checar-urls'). Cada afirmação/numero do roteiro deve ter uma entrada em 'afirmacoes' apontando para uma ou mais 'fontes'. Use status 'verificado' quando o valor foi conferido na fonte primária/oficial; 'a_revisar' quando é derivado, aproximado ou ainda não conferido; 'descartado' quando a afirmação saiu do roteiro.",
+  "fontes": [
+    {
+      "id": "F1",
+      "titulo": "Moon Facts — Earth's Moon",
+      "autores": "NASA Science",
+      "ano": null,
+      "veiculo": "NASA Science",
+      "tipo": "institucional",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Página oficial: distância média de 238.855 milhas (384.400 km)."
+    },
+    {
+      "id": "F2",
+      "titulo": "Moon Fact Sheet",
+      "autores": "NASA Goddard Space Flight Center (NSSDC)",
+      "ano": null,
+      "veiculo": "NASA Space Science Data Coordinated Archive",
+      "tipo": "dados_oficiais",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Tabela oficial: semi-eixo maior 0,3844e6 km; período sideral 27,3217 dias; velocidade orbital média 1,022 km/s."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "A1",
+      "afirmacao": "A distância média entre a Terra e a Lua é de cerca de 384.400 km.",
+      "valor": "384400",
+      "unidade": "km",
+      "cena_id": "gancho_3d",
+      "falas": ["g2"],
+      "fontes": ["F1", "F2"],
+      "status": "verificado",
+      "observacao": "Valor publicado nas duas fontes; card e narração usam o mesmo arredondamento."
+    },
+    {
+      "id": "A2",
+      "afirmacao": "No primeiro segundo de queda, uma órbita circular de raio 384.400 km e velocidade 1,022 km/s 'cai' cerca de 1,4 mm (1,36 mm).",
+      "valor": "1,4",
+      "unidade": "mm no 1º segundo",
+      "cena_id": "virada_3d",
+      "falas": ["v2"],
+      "fontes": ["F2"],
+      "status": "a_revisar",
+      "observacao": "Valor DERIVADO (não publicado): a = v²/R = 2,72 mm/s²; d = ½·a·t² = 1,36 mm em 1 s (arredonda para 1,4 mm); a velocidade em direção à Terra após 1 s é 2,72 mm/s. Conferir unidade no card ('mm no 1º segundo', não 'mm/s')."
+    }
+  ]
+}

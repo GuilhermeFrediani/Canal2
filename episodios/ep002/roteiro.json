@@ -1,0 +1,906 @@
+{
+  "_nota": "Roteiro do ep002 (episódio longo de teste, alvo ~6 min). Modo timeline 'narracao': o gerar_audio.py mede os MP3 e calcula duracao_s/frames das cenas 3D; as cenas H3 precisam de duracao_s (aqui: 6.0 s cada). Os tempos de overlay (t_inicio/t_fim dos cards, banner) foram posicionados para casar com o MOMENTO da fala que cita o número (estimado a ~3,2 palavras/s); após o TTS, conferir com render_frames.py --teste e ajustar se sair fora de sincronia. Números: todos com linha em fontes.json (A1-A11); o card 'alguns % de um oceano' foi trocado pelo valor suportado de F5 (20x o flux de impactadores).",
+  "titulo": "E se a água dos seus oceanos não veio daqui? O segredo guardado nas rochas da Apollo",
+  "canal": "Canal 2",
+  "tema": "astronomia / ciência planetária",
+  "formato": "vídeo didático de ~6 min (gancho + contexto + mecanismo 3D + virada + conclusão)",
+  "timeline": {
+    "modo": "narracao",
+    "pre_roll_s": 0.25,
+    "pos_roll_s": 0.8,
+    "pausa_entre_falas_s": 0.35,
+    "duracao_min_3d_s": 4.0,
+    "offset_h3_s": 0.15,
+    "tolerancia_s": 0.02
+  },
+  "duracao_final_s": 342.933334,
+  "fps_final": 30,
+  "resolucao_final": [
+    1280,
+    720
+  ],
+  "blocos": [
+    {
+      "nome": "gancho",
+      "alvo": "0:00–0:20",
+      "cenas": [
+        "gancho_h3",
+        "gancho_3d"
+      ],
+      "regra": "melhor cena H3 de impacto nos primeiros 5 s; sem introdução longa"
+    },
+    {
+      "nome": "contexto",
+      "alvo": "0:20–1:20",
+      "cenas": [
+        "contexto_3d"
+      ],
+      "regra": "por que isso importa; pergunta central; números com fonte"
+    },
+    {
+      "nome": "mecanismo",
+      "alvo": "1:20–3:30",
+      "cenas": [
+        "mecanismo_1",
+        "mecanismo_2"
+      ],
+      "regra": "explicação passo a passo em 3D; cada número novo com fonte em fontes.json"
+    },
+    {
+      "nome": "virada",
+      "alvo": "3:30–4:40",
+      "cenas": [
+        "virada_h3",
+        "virada_3d",
+        "virada_h3b"
+      ],
+      "regra": "2 clipes H3 no ponto de surpresa + a explicação da virada"
+    },
+    {
+      "nome": "conclusao",
+      "alvo": "4:40–6:00",
+      "cenas": [
+        "conclusao_3d"
+      ],
+      "regra": "resumo em 3 frases + pergunta para os comentários; sem cartela final longa"
+    }
+  ],
+  "cenas": [
+    {
+      "id": "gancho_h3",
+      "tipo": "h3",
+      "bloco": "gancho",
+      "arquivo": "clipes_h3/h3_gancho.mp4",
+      "duracao_s": 6.0,
+      "titulo": "Chuva de meteoritos atingindo um oceano primordial",
+      "obs": "H3 #1 — melhor clipe do episódio, começa em 0:00; áudio nativo do H3 é descartado",
+      "inicio_s": 0.0,
+      "fim_s": 6.0,
+      "frames": 180
+    },
+    {
+      "id": "gancho_3d",
+      "tipo": "3d",
+      "shot": "C",
+      "bloco": "gancho",
+      "titulo": "E se a água dos seus oceanos não veio daqui?",
+      "titulo_html": "E se a água dos seus oceanos <span class=\"destaque\">não veio daqui?</span>",
+      "chamada": "o segredo está em 382 quilos de rocha",
+      "textos": {
+        "tarja": "CANAL 2 · O SEGREDO DA ÁGUA",
+        "rodape": "fontes e contas na descrição",
+        "final": "A pergunta deste vídeo.",
+        "final_html": "A pergunta <span class=\"amarelo\">deste vídeo.</span>",
+        "banner_t_inicio": 13.0
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "terra",
+            "escala": 1.3,
+            "rot_base": 0.3,
+            "rot_vel": 0.16,
+            "inclinacao": 0.15
+          },
+          "satelite": {
+            "textura": "lua",
+            "escala": 0.42,
+            "rot_base": -0.4,
+            "rot_vel": 0.2
+          },
+          "orbita": {
+            "e2": [
+              0.0,
+              0.2,
+              0.4
+            ],
+            "R": 3.0,
+            "centro": [
+              1.2,
+              -0.4,
+              0
+            ],
+            "theta_inicio": 2.8,
+            "theta_vel": -0.25,
+            "cor": 6264575,
+            "opacidade": 0.45
+          },
+          "camera": {
+            "pos_ini": [
+              -0.5,
+              0.6,
+              9.7
+            ],
+            "pos_fim": [
+              0.05,
+              0.25,
+              9.0
+            ],
+            "look_ini": [
+              -0.1,
+              -0.2,
+              0
+            ],
+            "look_fim": [
+              0.05,
+              -0.25,
+              0
+            ]
+          },
+          "setas": {
+            "velocidade": {
+              "visivel": false
+            },
+            "gravidade": {
+              "visivel": false
+            }
+          }
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 13.0
+        },
+        "anotacoes": []
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "rochas trazidas pela Apollo",
+          "valor": 382,
+          "sufixo": " kg",
+          "casas": 0,
+          "t_inicio": 0.8,
+          "t_fim": 2.8
+        },
+        {
+          "id": "n2",
+          "rotulo": "lacradas há mais de",
+          "valor": 50,
+          "sufixo": " anos",
+          "casas": 0,
+          "t_inicio": 7.0,
+          "t_fim": 9.0
+        }
+      ],
+      "inicio_s": 6.0,
+      "fim_s": 24.3,
+      "duracao_s": 18.3,
+      "frames": 549,
+      "fps": 30
+    },
+    {
+      "id": "contexto_3d",
+      "tipo": "3d",
+      "shot": "D",
+      "bloco": "contexto",
+      "titulo": "Um cofre lacrado há mais de 50 anos",
+      "titulo_html": "Um cofre <span class=\"destaque\">lacrado</span> há mais de 50 anos",
+      "chamada": "Taurus-Littrow, Apollo 17, dezembro de 1972",
+      "textos": {
+        "tarja": "CANAL 2 · O SEGREDO DA ÁGUA",
+        "rodape": "382 kg no total · Apollo · NASA"
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "terra",
+            "escala": 1.4,
+            "rot_base": 0.8,
+            "rot_vel": 0.12,
+            "inclinacao": 0.2
+          },
+          "satelite": {
+            "textura": "lua",
+            "escala": 0.44,
+            "rot_base": -0.4,
+            "rot_vel": 0.2
+          },
+          "orbita": {
+            "e2": [
+              0.15,
+              0.32,
+              0.2
+            ],
+            "R": 3.2,
+            "centro": [
+              -1.0,
+              0.0,
+              0
+            ],
+            "theta_inicio": 0.6,
+            "theta_vel": 0.45,
+            "cor": 16744272,
+            "opacidade": 0.5
+          },
+          "camera": {
+            "pos_ini": [
+              0.2,
+              0.5,
+              10.2
+            ],
+            "pos_fim": [
+              -0.2,
+              0.2,
+              9.4
+            ],
+            "look_ini": [
+              0.0,
+              -0.2,
+              0
+            ],
+            "look_fim": [
+              -0.1,
+              -0.2,
+              0
+            ]
+          },
+          "setas": {
+            "velocidade": {
+              "visivel": false
+            },
+            "gravidade": {
+              "visivel": false
+            }
+          }
+        },
+        "overlay": {
+          "modo": "legenda",
+          "legenda_janela": [
+            0.5,
+            null,
+            0.35
+          ]
+        },
+        "anotacoes": []
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "tubo de sondagem enterrado",
+          "valor": 60,
+          "sufixo": " cm",
+          "casas": 0,
+          "t_inicio": 7.0,
+          "t_fim": 11.0
+        },
+        {
+          "id": "n2",
+          "rotulo": "amostra guardada por mais de",
+          "valor": 50,
+          "sufixo": " anos",
+          "casas": 0,
+          "t_inicio": 44.0,
+          "t_fim": 48.0
+        },
+        {
+          "id": "n3",
+          "rotulo": "massa de água da Terra",
+          "valor": 1.4,
+          "sufixo": " × 10²¹ kg",
+          "casas": 1,
+          "t_inicio": 52.0,
+          "t_fim": 58.0
+        }
+      ],
+      "inicio_s": 24.3,
+      "fim_s": 89.1,
+      "duracao_s": 64.8,
+      "frames": 1944,
+      "fps": 30
+    },
+    {
+      "id": "mecanismo_1",
+      "tipo": "3d",
+      "shot": "E",
+      "bloco": "mecanismo",
+      "titulo": "A tese dos meteoritos não fecha a conta",
+      "titulo_html": "A tese dos meteoritos <span class=\"destaque\">não fecha a conta</span>",
+      "chamada": "o regolito lunar é o arquivo que a Terra apagou",
+      "textos": {
+        "tarja": "CANAL 2 · O SEGREDO DA ÁGUA",
+        "rodape": "Gargano et al., PNAS 2026"
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#8a5a3c",
+            "escala": 1.45,
+            "rot_base": 1.1,
+            "rot_vel": 0.1,
+            "inclinacao": 0.2
+          },
+          "satelite": {
+            "textura": "lua",
+            "escala": 0.4,
+            "rot_base": -0.4,
+            "rot_vel": 0.2
+          },
+          "orbita": {
+            "e2": [
+              0.0,
+              0.12,
+              0.3
+            ],
+            "R": 3.5,
+            "centro": [
+              0.2,
+              -0.5,
+              0
+            ],
+            "theta_inicio": 0.2,
+            "theta_vel": 0.35,
+            "cor": 6264575,
+            "opacidade": 0.4
+          },
+          "camera": {
+            "pos_ini": [
+              0.0,
+              0.4,
+              10.4
+            ],
+            "pos_fim": [
+              0.2,
+              0.2,
+              9.6
+            ],
+            "look_ini": [
+              0.0,
+              -0.2,
+              0
+            ],
+            "look_fim": [
+              0.1,
+              -0.2,
+              0
+            ]
+          },
+          "setas": {
+            "velocidade": {
+              "visivel": false
+            },
+            "gravidade": {
+              "visivel": false
+            }
+          }
+        },
+        "overlay": {
+          "modo": "limpo"
+        },
+        "anotacoes": []
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "meteoritos no regolito lunar",
+          "valor": 1,
+          "sufixo": "% (mínimo)",
+          "casas": 0,
+          "t_inicio": 58.0,
+          "t_fim": 63.0
+        },
+        {
+          "id": "n2",
+          "rotulo": "cenário extremo: impactadores na Terra",
+          "valor": 20,
+          "sufixo": "× mais que a Lua",
+          "casas": 0,
+          "t_inicio": 96.0,
+          "t_fim": 102.0
+        }
+      ],
+      "inicio_s": 89.1,
+      "fim_s": 205.566667,
+      "duracao_s": 116.46666666666667,
+      "frames": 3494,
+      "fps": 30
+    },
+    {
+      "id": "mecanismo_2",
+      "tipo": "3d",
+      "shot": "F",
+      "bloco": "mecanismo",
+      "titulo": "O enxofre que não deveria estar aí",
+      "titulo_html": "O enxofre que <span class=\"ciano\">não deveria</span> estar aí",
+      "chamada": "Delta33S negativo — fora do padrão telúrico",
+      "textos": {
+        "tarja": "CANAL 2 · O SEGREDO DA ÁGUA",
+        "rodape": "Dottin et al., JGR: Planets 2025",
+        "final": "Duas explicações na mesa.",
+        "final_html": "Duas explicações <span class=\"amarelo\">na mesa.</span>",
+        "banner_t_inicio": 47.0
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "lua",
+            "escala": 1.5,
+            "rot_base": 0.5,
+            "rot_vel": 0.15,
+            "inclinacao": -0.15
+          },
+          "satelite": {
+            "textura": "cor",
+            "cor": "#3c6e8a",
+            "escala": 0.35,
+            "rot_base": -0.4,
+            "rot_vel": 0.2
+          },
+          "orbita": {
+            "e2": [
+              -0.1,
+              0.35,
+              0.25
+            ],
+            "R": 2.8,
+            "centro": [
+              0.9,
+              0.0,
+              0
+            ],
+            "theta_inicio": -0.8,
+            "theta_vel": 0.7,
+            "cor": 3404464,
+            "opacidade": 0.5
+          },
+          "setas": {
+            "velocidade": {
+              "visivel": false
+            },
+            "gravidade": {
+              "visivel": false
+            }
+          }
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 47.0
+        },
+        "anotacoes": []
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "delta33S nas amostras",
+          "valor": -2.8,
+          "sufixo": " a -0.1 (‰)",
+          "casas": 1,
+          "t_inicio": 8.0,
+          "t_fim": 13.0
+        },
+        {
+          "id": "n2",
+          "rotulo": "delta34S nas amostras",
+          "valor": -4.1,
+          "sufixo": " a +1.5 (‰)",
+          "casas": 1,
+          "t_inicio": 34.0,
+          "t_fim": 39.0
+        }
+      ],
+      "inicio_s": 205.566667,
+      "fim_s": 258.7,
+      "duracao_s": 53.13333333333333,
+      "frames": 1594,
+      "fps": 30
+    },
+    {
+      "id": "virada_h3",
+      "tipo": "h3",
+      "bloco": "virada",
+      "arquivo": "clipes_h3/h3_virada.mp4",
+      "duracao_s": 6.0,
+      "titulo": "Colisão Theia — detritos em órbita formando a Lua",
+      "obs": "H3 #2 — ponto de surpresa; sem textos no clipe",
+      "inicio_s": 258.7,
+      "fim_s": 264.7,
+      "frames": 180
+    },
+    {
+      "id": "virada_3d",
+      "tipo": "3d",
+      "shot": "G",
+      "bloco": "virada",
+      "titulo": "A virada: um planeta do tamanho de Marte",
+      "titulo_html": "A virada: um planeta do tamanho de <span class=\"ciano\">Marte</span>",
+      "chamada": "Theia — e a Lua pode ter nascido dela",
+      "textos": {
+        "tarja": "CANAL 2 · O SEGREDO DA ÁGUA",
+        "rodape": "NASA Moon Facts · Herwartz et al. 2014",
+        "final": "Uma das explicações aponta para o impacto.",
+        "final_html": "Uma das explicações aponta para o <span class=\"amarelo\">impacto.</span>",
+        "banner_t_inicio": 24.0
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#c2543a",
+            "escala": 1.3,
+            "rot_base": 0.9,
+            "rot_vel": 0.25,
+            "inclinacao": 0.15
+          },
+          "satelite": {
+            "textura": "lua",
+            "escala": 0.45,
+            "rot_base": -0.4,
+            "rot_vel": 0.2
+          },
+          "orbita": {
+            "e2": [
+              0.18,
+              0.28,
+              0.18
+            ],
+            "R": 3.3,
+            "centro": [
+              -0.9,
+              -0.2,
+              0
+            ],
+            "theta_inicio": 2.4,
+            "theta_vel": -0.4,
+            "cor": 1697508,
+            "opacidade": 0.5
+          },
+          "camera": {
+            "pos_ini": [
+              -0.3,
+              0.5,
+              9.8
+            ],
+            "pos_fim": [
+              0.1,
+              0.2,
+              9.0
+            ],
+            "look_ini": [
+              -0.1,
+              -0.2,
+              0
+            ],
+            "look_fim": [
+              0.05,
+              -0.25,
+              0
+            ]
+          },
+          "setas": {
+            "velocidade": {
+              "visivel": false
+            },
+            "gravidade": {
+              "visivel": false
+            }
+          }
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 24.0
+        },
+        "anotacoes": []
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "tamanho do impactador",
+          "valor": 1,
+          "sufixo": "× Marte",
+          "casas": 0,
+          "t_inicio": 1.0,
+          "t_fim": 4.0
+        }
+      ],
+      "inicio_s": 264.7,
+      "fim_s": 298.7,
+      "duracao_s": 34.0,
+      "frames": 1020,
+      "fps": 30
+    },
+    {
+      "id": "virada_h3b",
+      "tipo": "h3",
+      "bloco": "virada",
+      "arquivo": "clipes_h3/h3_virada2.mp4",
+      "duracao_s": 5.166667,
+      "titulo": "Detritos em órbita coalescendo em uma Lua jovem",
+      "obs": "H3 #3 - opcional; se o orçamento de tempo apertar, remover esta cena e o arquivo h3_settings3. Passo 3: clipe gerado com video_length 5s (124 quadros @24fps = 5,166667 s); duracao_s ajustada ao clipe real em vez de 6,0 s para nao dessincronizar a montagem",
+      "inicio_s": 298.7,
+      "fim_s": 303.866667,
+      "frames": 155
+    },
+    {
+      "id": "conclusao_3d",
+      "tipo": "3d",
+      "shot": "H",
+      "bloco": "conclusao",
+      "titulo": "O oceano que talvez não seja daqui",
+      "titulo_html": "O oceano que <span class=\"destaque\">talvez não seja daqui</span>",
+      "chamada": "E você? A água dos oceanos veio de dentro ou de fora?",
+      "textos": {
+        "tarja": "CANAL 2 · O SEGREDO DA ÁGUA",
+        "rodape": "fontes e contas na descrição"
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "terra",
+            "escala": 1.35,
+            "rot_base": 0.3,
+            "rot_vel": 0.16,
+            "inclinacao": 0.15
+          },
+          "satelite": {
+            "textura": "lua",
+            "escala": 0.42,
+            "rot_base": -0.4,
+            "rot_vel": 0.2
+          },
+          "orbita": {
+            "e2": [
+              0.0,
+              0.26,
+              0.34
+            ],
+            "R": 3.0,
+            "centro": [
+              0.8,
+              -0.3,
+              0
+            ],
+            "theta_inicio": 0.9,
+            "theta_vel": -0.5,
+            "cor": 6264575,
+            "opacidade": 0.45
+          },
+          "camera": {
+            "pos_ini": [
+              0.3,
+              0.4,
+              10.0
+            ],
+            "pos_fim": [
+              0.0,
+              0.15,
+              8.8
+            ],
+            "look_ini": [
+              0.0,
+              -0.2,
+              0
+            ],
+            "look_fim": [
+              0.0,
+              -0.25,
+              0
+            ]
+          },
+          "setas": {
+            "velocidade": {
+              "visivel": false
+            },
+            "gravidade": {
+              "visivel": false
+            }
+          }
+        },
+        "overlay": {
+          "modo": "legenda",
+          "legenda_janela": [
+            0.5,
+            null,
+            0.35
+          ]
+        },
+        "anotacoes": []
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "meteoritos no regolito lunar",
+          "valor": 1,
+          "sufixo": "% (mínimo)",
+          "casas": 0,
+          "t_inicio": 1.5,
+          "t_fim": 4.5
+        },
+        {
+          "id": "n2",
+          "rotulo": "rochas trazidas pela Apollo",
+          "valor": 382,
+          "sufixo": " kg",
+          "casas": 0,
+          "t_inicio": 6.5,
+          "t_fim": 9.5
+        }
+      ],
+      "inicio_s": 303.866667,
+      "fim_s": 342.933334,
+      "duracao_s": 39.06666666666667,
+      "frames": 1172,
+      "fps": 30
+    }
+  ],
+  "narracao": [
+    {
+      "id": "g1",
+      "cena_id": "gancho_h3",
+      "texto": "Este oceano existe há mais de quatro bilhões de anos. Mas a água dele pode não ser daqui.",
+      "arquivo": "audio/g1.mp3",
+      "duracao_s": 5.52,
+      "offset_na_cena_s": 0.15,
+      "inicio_s": 0.15
+    },
+    {
+      "id": "g2",
+      "cena_id": "gancho_3d",
+      "texto": "As missões Apollo trouxeram, no total, trezentos e oitenta e dois quilos de rocha e solo lunar. Uma parte desse tesouro ficou lacrada por mais de cinquenta anos, esperando por tecnologia que ainda não existia. Em sete minutos, você vai entender por que essas rochas estão reescrevendo a história da água dos seus oceanos.",
+      "arquivo": "audio/g2.mp3",
+      "duracao_s": 17.232,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 6.25
+    },
+    {
+      "id": "c1",
+      "cena_id": "contexto_3d",
+      "texto": "Em dezembro de mil novecentos e setenta e dois, a Apollo dezenas e sete pousou no Mar da Tranquilidade, entre montanhas e vales chamados Taurus-Littrow. Os astronautas Gene Cernan e Harrison Schmitt enteraram um tubo de sondagem cerca de sessenta centímetros no solo lunar. Diferente das outras missões, esse tubo preservou o solo em camadas — uma coluna intacta, como os anéis de uma árvore, com a história de bilhões de impactos empilhados um sobre o outro. Foi a última vez que humanos pisaram na Lua.",
+      "arquivo": "audio/c1.mp3",
+      "duracao_s": 27.048,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 24.55
+    },
+    {
+      "id": "c2",
+      "cena_id": "contexto_3d",
+      "texto": "De volta à Terra, o tubo foi selado numa câmara de hélio, num programa chamado ANGSA, com uma ideia simples e ambiciosa: deixar essa amostra intocada para a próxima geração de cientistas — a geração que tivesse os instrumentos para fazer as perguntas que a nossa não sabia fazer.",
+      "arquivo": "audio/c2.mp3",
+      "duracao_s": 15.144,
+      "offset_na_cena_s": 27.648,
+      "inicio_s": 51.948
+    },
+    {
+      "id": "c3",
+      "cena_id": "contexto_3d",
+      "texto": "Porque a pergunta que atravessa a ciência planetária é simples: de onde veio a água dos oceanos? A massa de água da Terra é de cerca de um vírgula quatro vezes dez à vinte e um quilogramas. E a tese mais aceita por décadas dizia que essa água veio de fora: meteoritos e cometas que bombardearam o planeta jovem, entregando, ao longo de eras, todo o volume dos oceanos.",
+      "arquivo": "audio/c3.mp3",
+      "duracao_s": 20.832,
+      "offset_na_cena_s": 43.142,
+      "inicio_s": 67.442
+    },
+    {
+      "id": "m1",
+      "cena_id": "mecanismo_1",
+      "texto": "A ideia era elegante: asteroides e cometas, ao longo de bilhões de anos, teriam entregue a água dos oceanos. Só que a Terra apagou esse registro — a tectônica de placas, a erosão e o vulcanismo reciclaram a crosta e destruíram as evidências do bombardeio antigo. A Lua, por outro lado, guardou tudo. Sua superfície está coberta de regolito: uma camada global de poeira e rocha quebrada, moída por bilhões de impactos, que mixa e preserva cada fragmento que caiu ali. Na Terra, cada impactador antigo deixou um rastro que foi apagado; na Lua, cada um virou parte do solo.",
+      "arquivo": "audio/m1.mp3",
+      "duracao_s": 32.328,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 89.35
+    },
+    {
+      "id": "m2",
+      "cena_id": "mecanismo_1",
+      "texto": "Um estudo publicado na Proceedings of the National Academy of Sciences, em twenty twenty-six, resolveu esse problema de um jeito inesperado. Em vez de rastrear metais raros dos meteoritos, os cientistas mediram três isótopos do oxigênio no regolito lunar — porque o oxigênio é o elemento mais comum nas rochas, e cada família de meteoritos carrega uma assinatura isotópica própria. Isso permitiu separar o sinal dos meteoritos do ruído criado pela vaporização dos impactos. Resultado: material de impactadores — provavelmente meteoritos ricos em carbono, do tipo CM ou ureilito — representa pelo menos um por cento da massa do regolito lunar.",
+      "arquivo": "audio/m2.mp3",
+      "duracao_s": 35.976,
+      "offset_na_cena_s": 32.928,
+      "inicio_s": 122.028
+    },
+    {
+      "id": "m3",
+      "cena_id": "mecanismo_1",
+      "texto": "Com esse número em mãos, a equipe fez as contas no cenário mais generoso possível para a tese dos meteoritos: e se a Terra tivesse recebido cerca de vinte vezes mais impactadores que a Lua? E se o solo lunar fosse ainda mais profundo e fraturado, capturando mais material? Mesmo assim, a água entregue por meteoritos nos últimos quatro bilhões de anos seria de no máximo alguns poucos por cento de um único oceano. É o teto da conta — não a média.",
+      "arquivo": "audio/m3.mp3",
+      "duracao_s": 24.12,
+      "offset_na_cena_s": 69.254,
+      "inicio_s": 158.354
+    },
+    {
+      "id": "m4",
+      "cena_id": "mecanismo_1",
+      "texto": "E a Terra tem muito mais água do que isso. Estimativas independentes apontam para a ordem de vários oceanos de água. A diferença entre o que chegou e o que existe é enorme: meteoritos tardios não conseguem explicar a maioria da água dos oceanos. Se cada gota tivesse vindo do espaço, o céu teria que ter chovado por eras. A tese clássica precisa de uma correção — e ela vem de onde ninguém esperava.",
+      "arquivo": "audio/m4.mp3",
+      "duracao_s": 21.936,
+      "offset_na_cena_s": 93.724,
+      "inicio_s": 182.824
+    },
+    {
+      "id": "m5",
+      "cena_id": "mecanismo_2",
+      "texto": "E é aqui que entra o enxofre. A amostra selada da Apollo dezenas e sete foi reaberta nos últimos anos, e uma equipe da Brown University analisou sulfetos presos em rochas vulcânicas do manto lunar — erupcionadas de lá embaixo há bilhões de anos. O que encontraram foi uma assinatura de isótopos inesperadamente baixa em enxofre trinta e três: valores muito diferentes de qualquer coisa encontrada na Terra. Isso porque o enxofre tem quatro isótopos estáveis, e a proporção entre eles funciona como uma impressão digital de onde o material nasceu. Na primeira leitura, o cientista achou que estava errado. Não estava.",
+      "arquivo": "audio/m5.mp3",
+      "duracao_s": 32.88,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 205.817
+    },
+    {
+      "id": "m6",
+      "cena_id": "mecanismo_2",
+      "texto": "O resultado, publicado na Journal of Geophysical Research: Planets, em twenty twenty-five, mostra que o enxofre do manto lunar mistura pelo menos duas fontes: uma compatível com o esperado e outra exótica, processada pela luz. Algo estranho aconteceu ali embaixo, há bilhões de anos. E a resposta está ligada à origem da própria Lua.",
+      "arquivo": "audio/m6.mp3",
+      "duracao_s": 18.84,
+      "offset_na_cena_s": 33.48,
+      "inicio_s": 239.047
+    },
+    {
+      "id": "v1",
+      "cena_id": "virada_h3",
+      "texto": "A resposta pode estar na maior catástrofe do sistema Terra-Lua.",
+      "arquivo": "audio/v1.mp3",
+      "duracao_s": 4.2,
+      "offset_na_cena_s": 0.15,
+      "inicio_s": 258.85
+    },
+    {
+      "id": "v2",
+      "cena_id": "virada_3d",
+      "texto": "Há bilhões de anos, um planeta do tamanho de Marte — conhecido como Theia — colidiu com a Terra. Os detritos dessa colisão formaram a Lua. E Theia carregava uma assinatura química própria, diferente da nossa.",
+      "arquivo": "audio/v2.mp3",
+      "duracao_s": 11.568,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 264.95
+    },
+    {
+      "id": "v3",
+      "cena_id": "virada_3d",
+      "texto": "Se o enxofre exótico é um vestígio desse impactador, ele teria sobrevivido no manto lunar por bilhões de anos: a assinatura química do planeta que formou a Lua, dentro de uma rocha trazida pela Apollo. A outra explicação, ainda em disputa, não envolve colisão — envolve uma fina atmosfera lunar antiga, onde a luz ultravioleta transformou o enxofre antes de ele descer para o interior.",
+      "arquivo": "audio/v3.mp3",
+      "duracao_s": 21.0,
+      "offset_na_cena_s": 12.168,
+      "inicio_s": 276.868
+    },
+    {
+      "id": "v4",
+      "cena_id": "virada_h3b",
+      "texto": "A dúvida ainda está na mesa — e é isso que mantém a ciência viva.",
+      "arquivo": "audio/v4.mp3",
+      "duracao_s": 4.128,
+      "offset_na_cena_s": 0.15,
+      "inicio_s": 298.85
+    },
+    {
+      "id": "f1",
+      "cena_id": "conclusao_3d",
+      "texto": "Resumo em três frases. Um: a água dos oceanos não parece ter vindo de meteoritos tardios — a conta não fecha, faltam muitos oceanos. Dois: as rochas da Apollo guardam uma assinatura de enxofre sem exemplo na Terra. Três: as duas explicações — a atmosfera antiga ou o planeta que formou a Lua — apontam para o passado mais profundo do sistema Terra-Lua. E a pergunta central, de onde veio a água, continua em aberto, mais profunda do que parece.",
+      "arquivo": "audio/f1.mp3",
+      "duracao_s": 25.2,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 304.117
+    },
+    {
+      "id": "f2",
+      "cena_id": "conclusao_3d",
+      "texto": "A ciência é assim: às vezes o segredo estava lacrado na estante há cinquenta anos, esperando alguém com os instrumentos certos para abrir. E você: o que acha — a água dos oceanos veio de dentro ou de fora? Comenta aqui.",
+      "arquivo": "audio/f2.mp3",
+      "duracao_s": 12.456,
+      "offset_na_cena_s": 25.8,
+      "inicio_s": 329.667
+    }
+  ],
+  "musica": {
+    "arquivo": "audio/musica.wav",
+    "volume": 0.16,
+    "duracao_s": 342.933334,
+    "descricao": "leito sintetizado em Lá menor, 100 bpm (gerado por gerar_audio.py; duracao_s recalculada)"
+  }
+}

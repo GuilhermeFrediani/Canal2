@@ -1,0 +1,19 @@
+{
+  "model_type": "minimax_h3_fl2va_pruned",
+  "num_inference_steps": 4,
+  "resolution": "864x480",
+  "force_fps": 24,
+  "seed": 9302,
+  "guidance_scale": 1,
+  "flow_shift": 12,
+  "skip_steps_cache_type": "",
+  "audio_prompt_type": "",
+  "activated_loras": ["https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/main/loras/minimax_h3_pi_4step_lora_bf16.safetensors"],
+  "loras_multipliers": "1.0",
+  "config": "gguf_q4_k_m",
+  "video_length": "6s",
+  "prompt": "integrated_multimodal_description: Stylized 3D animated film, Pixar-style microscopic scene, rich colors, dramatic rim lighting on dark background. EN: A giant pale white amoeba-like immune cell with a soft glowing membrane reaches out flowing pseudopods, arm-like lobes of its own body wrapping around a small bright green rod-shaped bacterium. The bacterium struggles briefly as the white lobes close over it completely, engulfing it whole into the cell's translucent body. [Shot 1] Slow cinematic close-up: the white cell's pseudopods flow around the green bacterium from all sides, membrane sealing over it, warm rim light glowing on the cell surface. AT END: the bacterium is fully inside the pale cell, the membrane smooth again.\noverall_soundscape: Soft wet flowing sounds, deep gentle pulses.\nnon_diegetic_music: N/A",
+  "_tag": "CANAL2_H3_ENGOLIDA",
+  "_episodio": "ep003 - O glóbulo branco que vira caçador (drible)",
+  "_origem": "Passo 7: teste de tema novo (biologia microscópica); clipe 2 de 2"
+}

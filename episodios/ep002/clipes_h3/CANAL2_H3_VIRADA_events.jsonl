@@ -1,0 +1,100 @@
+{"t": "2026-12-30T10:57:48", "elapsed_s": 0.0, "kind": "start", "data": {"tag": "CANAL2_H3_VIRADA", "pid": 10672, "model_type": "minimax_h3_fl2va_pruned", "settings": {"model_type": "minimax_h3_fl2va_pruned", "num_inference_steps": 4, "resolution": "864x480", "force_fps": 24, "seed": 8102, "guidance_scale": 1, "flow_shift": 12, "skip_steps_cache_type": "", "audio_prompt_type": "", "activated_loras": ["https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/main/loras/minimax_h3_pi_4step_lora_bf16.safetensors"], "loras_multipliers": "1.0", "config": "gguf_q4_k_m", "video_length": "6s", "prompt": "integrated_multimodal_description: Stylized 3D animated film, Pixar-style cinematic space scene, rich colors, soft volumetric sunlight, deep starfield, dust particles. EN: A colossal stylized cartoon planet, rusty red-orange with swirling cloud bands, about half the size of a deep blue stylized cartoon Earth, collides with the young Earth in deep space. A brilliant white-orange flash erupts at the contact point, glowing debris and molten arcs spray outward into orbit, sparks and burning fragments scattering across the frame. Camera in a slow cinematic pull-back: the collision flash dominates the center while the debris field spreads to the edges, stars twinkling behind. [Shot 1] Slow continuous cinematic dolly backward from the giant impact, glowing debris arcs spreading, molten fragments tumbling, a sense of catastrophic scale. AT END: the debris field expands outward, the flash fading to embers against the starfield.\noverall_soundscape: Deep cosmic boom, fading rumble of debris, faint shimmering sparks.\nnon_diegetic_music: N/A", "_tag": "CANAL2_H3", "_episodio": "ep002 - E se a água dos seus oceanos não veio daqui? (virada - impacto Theia)", "_origem": "Passo 3: primeiro episódio longo do Canal 2 (teste); clipe 2 de 3"}}}
+{"t": "2026-12-30T10:57:57", "elapsed_s": 9.263, "kind": "defaults_loaded", "data": {"keys": 120}}
+{"t": "2026-12-30T10:57:57", "elapsed_s": 9.263, "kind": "settings_ready", "data": {"steps": 4, "resolution": "864x480", "seed": 8102, "lora": ["https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/main/loras/minimax_h3_pi_4step_lora_bf16.safetensors"], "video_length": "6s"}}
+{"t": "2026-12-30T10:57:57", "elapsed_s": 9.264, "kind": "submitted", "data": {"elapsed_since_start_s": 9.3}}
+{"t": "2026-12-30T10:57:57", "elapsed_s": 9.266, "kind": "started", "data": {"tasks": 1}}
+{"t": "2026-12-30T10:57:58", "elapsed_s": 9.866, "kind": "stream", "data": "[stdout] Loading Model 'ckpts\\MiniMax-H3-FL2VA-pruned_rank8_int8_convrot.safetensors' ..."}
+{"t": "2026-12-30T10:57:58", "elapsed_s": 9.867, "kind": "stream", "data": "[stdout] Loading Text Encoder 'ckpts\\Qwen3-VL-32B-Instruct\\qwen3vl-32B-MiniMax-H3-Q4_K_M.gguf' ..."}
+{"t": "2026-12-30T10:57:58", "elapsed_s": 9.876, "kind": "status", "data": "Loading..."}
+{"t": "2026-12-30T10:57:58", "elapsed_s": 9.876, "kind": "progress", "data": {"phase": "loading_model", "progress": 10, "current_step": null, "total_steps": null, "status": "Loading - Preparing Models"}}
+{"t": "2026-12-30T10:57:58", "elapsed_s": 10.723, "kind": "stream", "data": "[stdout] Loading MiniMax H3 Video VAE 'ckpts\\minimax_h3/minimax_h3_video_vae_int8_convrot.safetensors'..."}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.37, "kind": "stream", "data": "[stdout] \u001b[1m\u001b[95m******************* Applying MMGP Memory Profile 5 - VerylowRAM_LowVRAM (v4.6.3) *******************\u001b[0m"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.479, "kind": "stream", "data": "[stdout] Hooked to model 'transformer' (MiniMaxH3Model)"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.497, "kind": "stream", "data": "[stdout] Async loading plan for model 'transformer' : base size of 59.27 MB will be preloaded with a 371.05 MB async circular shuttle, prefetch window 1"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.498, "kind": "stream", "data": "[stdout] Hooked to model 'vae' (ModuleDict)"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.504, "kind": "stream", "data": "[stdout] Hooked to model 'video_encoder' (ModuleDict)"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.511, "kind": "stream", "data": "[stdout] Async loading plan for model 'video_encoder' : 343.97 MB will be preloaded (base size of 7.13 MB + 100.0% of recurrent layers data) with a 190.01 MB async circular shuttle, prefetch window 2"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.511, "kind": "stream", "data": "[stdout] Hooked to model 'audio_vae' (MiniMaxH3AudioVAE)"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.602, "kind": "stream", "data": "[stdout] Async loading plan for model 'audio_vae' : 577.27 MB will be preloaded (base size of 123.35 MB + 100.0% of recurrent layers data + 0.06 MB of other blocks) with a 278.31 MB async shuttle, prefetch window 1"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.605, "kind": "stream", "data": "[stdout] Hooked to model 'text_encoder' (Qwen3VLTextModel)"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.627, "kind": "stream", "data": "[stdout] Async loading plan for model 'text_encoder' : base size of 418.31 MB will be preloaded with a 262.85 MB async circular shuttle, prefetch window 1"}
+{"t": "2026-12-30T10:57:59", "elapsed_s": 11.627, "kind": "stream", "data": "[stdout] Hooked to model 'vision_encoder' (Qwen3VLVisionModel)"}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 11.883, "kind": "stream", "data": "[stdout] Async loading plan for model 'vision_encoder' : 338.84 MB will be preloaded (base size of 8.44 MB + 100.0% of recurrent layers data + 96.31 MB of other blocks) with a 8.67 MB async circular shuttle, prefetch window 2"}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 11.883, "kind": "stream", "data": "[stdout] Hooked to model 'latent_upscaler' (MiniMaxH3LatentUpscaler)"}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 11.891, "kind": "stream", "data": "[stdout] Async loading plan for model 'latent_upscaler' : 658.57 MB will be preloaded (base size of 10.51 MB + 100.0% of recurrent layers data + 0.01 MB of other blocks) with a 27.00 MB async shuttle, prefetch window 2"}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 12.25, "kind": "status", "data": "Model Loaded"}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 12.25, "kind": "refresh_models", "data": "1798639081.468027"}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 12.268, "kind": "stream", "data": "[stdout] Lora 'loras\\minimax_h3\\minimax_h3_pi_4step_lora_bf16.safetensors' was loaded in model 'models.minimax_h3.transformer'"}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 12.527, "kind": "progress", "data": {"phase": "encoding_text", "progress": 18, "current_step": null, "total_steps": null, "status": "Encoding Prompt"}}
+{"t": "2026-12-30T10:58:00", "elapsed_s": 12.767, "kind": "stream", "data": "[stdout] [GGUF] embedding backend=PyTorch packed-row dequantization for Q4_K."}
+{"t": "2026-12-30T10:58:01", "elapsed_s": 12.807, "kind": "stream", "data": "[stderr] Encoding Text Prompt:   0%|          | 0/50 [00:00<?, ?it/s]"}
+{"t": "2026-12-30T10:58:01", "elapsed_s": 12.815, "kind": "progress", "data": {"phase": "encoding_text", "progress": 12, "current_step": 0, "total_steps": 50, "status": "Encoding Text Prompt | 0.3s"}}
+{"t": "2026-12-30T10:58:01", "elapsed_s": 13.015, "kind": "stream", "data": "[stdout] [GGUF] linear backend=PyTorch dense weight materialization for Q4_K."}
+{"t": "2026-12-30T10:58:02", "elapsed_s": 13.782, "kind": "stream", "data": "[stdout] [GGUF] linear backend=PyTorch dense weight materialization for Q6_K."}
+{"t": "2026-12-30T10:58:02", "elapsed_s": 13.877, "kind": "stream", "data": "[stderr] Encoding Text Prompt:   2%|▏         | 1/50 [00:01<00:52,  1.07s/it]"}
+{"t": "2026-12-30T10:58:02", "elapsed_s": 13.884, "kind": "progress", "data": {"phase": "encoding_text", "progress": 12, "current_step": 1, "total_steps": 50, "status": "Encoding Text Prompt | 1.4s / 53.8s"}}
+{"t": "2026-12-30T10:58:02", "elapsed_s": 14.247, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  10%|█         | 5/50 [00:01<00:10,  4.20it/s]"}
+{"t": "2026-12-30T10:58:02", "elapsed_s": 14.253, "kind": "progress", "data": {"phase": "encoding_text", "progress": 13, "current_step": 5, "total_steps": 50, "status": "Encoding Text Prompt | 1.7s / 14.7s"}}
+{"t": "2026-12-30T10:58:02", "elapsed_s": 14.582, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  16%|█▌        | 8/50 [00:01<00:07,  5.62it/s]"}
+{"t": "2026-12-30T10:58:02", "elapsed_s": 14.724, "kind": "progress", "data": {"phase": "encoding_text", "progress": 13, "current_step": 9, "total_steps": 50, "status": "Encoding Text Prompt | 2.2s / 10.9s"}}
+{"t": "2026-12-30T10:58:03", "elapsed_s": 14.976, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  22%|██▏       | 11/50 [00:02<00:06,  6.29it/s]"}
+{"t": "2026-12-30T10:58:03", "elapsed_s": 15.084, "kind": "progress", "data": {"phase": "encoding_text", "progress": 14, "current_step": 12, "total_steps": 50, "status": "Encoding Text Prompt | 2.6s / 9.7s"}}
+{"t": "2026-12-30T10:58:03", "elapsed_s": 15.369, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  30%|███       | 15/50 [00:02<00:04,  7.55it/s]"}
+{"t": "2026-12-30T10:58:03", "elapsed_s": 15.513, "kind": "progress", "data": {"phase": "encoding_text", "progress": 15, "current_step": 16, "total_steps": 50, "status": "Encoding Text Prompt | 3.0s / 8.7s"}}
+{"t": "2026-12-30T10:58:04", "elapsed_s": 15.792, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  36%|███▌      | 18/50 [00:02<00:04,  7.40it/s]"}
+{"t": "2026-12-30T10:58:04", "elapsed_s": 15.963, "kind": "progress", "data": {"phase": "encoding_text", "progress": 15, "current_step": 19, "total_steps": 50, "status": "Encoding Text Prompt | 3.4s / 8.6s"}}
+{"t": "2026-12-30T10:58:04", "elapsed_s": 16.238, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  42%|████▏     | 21/50 [00:03<00:04,  7.17it/s]"}
+{"t": "2026-12-30T10:58:04", "elapsed_s": 16.384, "kind": "progress", "data": {"phase": "encoding_text", "progress": 16, "current_step": 22, "total_steps": 50, "status": "Encoding Text Prompt | 3.9s / 8.4s"}}
+{"t": "2026-12-30T10:58:04", "elapsed_s": 16.66, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  48%|████▊     | 24/50 [00:03<00:03,  7.15it/s]"}
+{"t": "2026-12-30T10:58:05", "elapsed_s": 16.814, "kind": "progress", "data": {"phase": "encoding_text", "progress": 17, "current_step": 25, "total_steps": 50, "status": "Encoding Text Prompt | 4.3s / 8.3s"}}
+{"t": "2026-12-30T10:58:05", "elapsed_s": 17.097, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  54%|█████▍    | 27/50 [00:04<00:03,  7.06it/s]"}
+{"t": "2026-12-30T10:58:05", "elapsed_s": 17.245, "kind": "progress", "data": {"phase": "encoding_text", "progress": 17, "current_step": 28, "total_steps": 50, "status": "Encoding Text Prompt | 4.7s / 8.2s"}}
+{"t": "2026-12-30T10:58:05", "elapsed_s": 17.518, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  60%|██████    | 30/50 [00:04<00:02,  7.08it/s]"}
+{"t": "2026-12-30T10:58:05", "elapsed_s": 17.663, "kind": "progress", "data": {"phase": "encoding_text", "progress": 18, "current_step": 31, "total_steps": 50, "status": "Encoding Text Prompt | 5.1s / 8.1s"}}
+{"t": "2026-12-30T10:58:06", "elapsed_s": 17.933, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  66%|██████▌   | 33/50 [00:05<00:02,  7.13it/s]"}
+{"t": "2026-12-30T10:58:06", "elapsed_s": 18.084, "kind": "progress", "data": {"phase": "encoding_text", "progress": 18, "current_step": 34, "total_steps": 50, "status": "Encoding Text Prompt | 5.6s / 8.0s"}}
+{"t": "2026-12-30T10:58:06", "elapsed_s": 18.362, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  72%|███████▏  | 36/50 [00:05<00:01,  7.09it/s]"}
+{"t": "2026-12-30T10:58:06", "elapsed_s": 18.502, "kind": "progress", "data": {"phase": "encoding_text", "progress": 19, "current_step": 37, "total_steps": 50, "status": "Encoding Text Prompt | 6.0s / 8.0s"}}
+{"t": "2026-12-30T10:58:07", "elapsed_s": 18.784, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  78%|███████▊  | 39/50 [00:05<00:01,  7.09it/s]"}
+{"t": "2026-12-30T10:58:07", "elapsed_s": 18.932, "kind": "progress", "data": {"phase": "encoding_text", "progress": 20, "current_step": 40, "total_steps": 50, "status": "Encoding Text Prompt | 6.4s / 7.9s"}}
+{"t": "2026-12-30T10:58:07", "elapsed_s": 19.231, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  84%|████████▍ | 42/50 [00:06<00:01,  6.97it/s]"}
+{"t": "2026-12-30T10:58:07", "elapsed_s": 19.382, "kind": "progress", "data": {"phase": "encoding_text", "progress": 20, "current_step": 43, "total_steps": 50, "status": "Encoding Text Prompt | 6.9s / 7.9s"}}
+{"t": "2026-12-30T10:58:07", "elapsed_s": 19.655, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  90%|█████████ | 45/50 [00:06<00:00,  7.00it/s]"}
+{"t": "2026-12-30T10:58:08", "elapsed_s": 19.8, "kind": "progress", "data": {"phase": "encoding_text", "progress": 21, "current_step": 46, "total_steps": 50, "status": "Encoding Text Prompt | 7.3s / 7.9s"}}
+{"t": "2026-12-30T10:58:08", "elapsed_s": 20.08, "kind": "stream", "data": "[stderr] Encoding Text Prompt:  96%|█████████▌| 48/50 [00:07<00:00,  7.02it/s]"}
+{"t": "2026-12-30T10:58:08", "elapsed_s": 20.23, "kind": "progress", "data": {"phase": "encoding_text", "progress": 21, "current_step": 49, "total_steps": 50, "status": "Encoding Text Prompt | 7.7s / 7.9s"}}
+{"t": "2026-12-30T10:58:08", "elapsed_s": 20.566, "kind": "progress", "data": {"phase": "encoding_text", "progress": 22, "current_step": 50, "total_steps": 50, "status": "Encoding Text Prompt | 8.0s / 8.0s"}}
+{"t": "2026-12-30T10:58:08", "elapsed_s": 20.566, "kind": "progress", "data": {"phase": "inference", "progress": 15, "current_step": null, "total_steps": null, "status": "Preparing Conditioning"}}
+{"t": "2026-12-30T10:58:09", "elapsed_s": 21.622, "kind": "stream", "data": "[stderr] H3 denoising:   0%|          | 0/4 [00:00<?, ?it/s]"}
+{"t": "2026-12-30T10:58:09", "elapsed_s": 21.623, "kind": "progress", "data": {"phase": "inference", "progress": 20, "current_step": 0, "total_steps": 4, "status": "Denoising | 9.1s"}}
+{"t": "2026-12-30T10:58:10", "elapsed_s": 21.991, "kind": "stream", "data": "[stdout] [Kernels] Segmented Norm Modulation: pytorch (strict)."}
+{"t": "2026-12-30T10:58:10", "elapsed_s": 21.991, "kind": "stream", "data": "[stderr] H3 denoising:   0%|          | 0/4 [00:00<?, ?it/s]"}
+{"t": "2026-12-30T10:58:43", "elapsed_s": 55.197, "kind": "progress", "data": {"phase": "inference", "progress": 36, "current_step": 1, "total_steps": 4, "status": "Denoising | 42.7s / 2m 23s"}}
+{"t": "2026-12-30T10:58:43", "elapsed_s": 55.276, "kind": "stream", "data": "[stderr] H3 denoising:  25%|██▌       | 1/4 [00:33<01:40, 33.65s/it]"}
+{"t": "2026-12-30T10:59:16", "elapsed_s": 88.336, "kind": "stream", "data": "[stderr] H3 denoising:  50%|█████     | 2/4 [01:06<01:06, 33.31s/it]"}
+{"t": "2026-12-30T10:59:16", "elapsed_s": 88.344, "kind": "progress", "data": {"phase": "inference", "progress": 52, "current_step": 2, "total_steps": 4, "status": "Denoising | 1m 15s / 2m 22s"}}
+{"t": "2026-12-30T10:59:49", "elapsed_s": 121.504, "kind": "stream", "data": "[stderr] H3 denoising:  75%|███████▌  | 3/4 [01:39<00:33, 33.24s/it]"}
+{"t": "2026-12-30T10:59:49", "elapsed_s": 121.514, "kind": "progress", "data": {"phase": "inference", "progress": 68, "current_step": 3, "total_steps": 4, "status": "Denoising | 1m 48s / 2m 22s"}}
+{"t": "2026-12-30T11:00:22", "elapsed_s": 154.66, "kind": "stream", "data": "[stderr] H3 denoising: 100%|██████████| 4/4 [02:13<00:00, 33.21s/it]"}
+{"t": "2026-12-30T11:00:22", "elapsed_s": 154.66, "kind": "stream", "data": "[stderr] H3 denoising: 100%|██████████| 4/4 [02:13<00:00, 33.26s/it]"}
+{"t": "2026-12-30T11:00:22", "elapsed_s": 154.668, "kind": "progress", "data": {"phase": "decoding", "progress": 95, "current_step": 4, "total_steps": 4, "status": "VAE Decoding | 2m 22s / 2m 22s"}}
+{"t": "2026-12-30T11:00:22", "elapsed_s": 154.668, "kind": "progress", "data": {"phase": "decoding", "progress": 90, "current_step": null, "total_steps": null, "status": "VAE Decoding of Video and Audio"}}
+{"t": "2026-12-30T11:00:22", "elapsed_s": 154.673, "kind": "progress", "data": {"phase": "decoding", "progress": 85, "current_step": 0, "total_steps": 135, "status": "VAE Decoding | 2m 22s"}}
+{"t": "2026-12-30T11:00:34", "elapsed_s": 166.67, "kind": "stream", "data": "[stdout] [Kernels] Video RMSNorm + RoPE: kitchen (strict)."}
+{"t": "2026-12-30T11:00:34", "elapsed_s": 166.737, "kind": "stream", "data": "[stdout] [Kernels] Video SwiGLU: pytorch (strict)."}
+{"t": "2026-12-30T11:00:34", "elapsed_s": 166.748, "kind": "stream", "data": "[stdout] [Quanto][INT8] Injected Triton int8 kernels are being used."}
+{"t": "2026-12-30T11:00:35", "elapsed_s": 167.041, "kind": "progress", "data": {"phase": "decoding", "progress": 86, "current_step": 15, "total_steps": 135, "status": "VAE Decoding | 2m 34s / 4m 13s"}}
+{"t": "2026-12-30T11:00:39", "elapsed_s": 170.856, "kind": "progress", "data": {"phase": "decoding", "progress": 87, "current_step": 30, "total_steps": 135, "status": "VAE Decoding | 2m 38s / 3m 35s"}}
+{"t": "2026-12-30T11:00:42", "elapsed_s": 174.769, "kind": "progress", "data": {"phase": "decoding", "progress": 88, "current_step": 45, "total_steps": 135, "status": "VAE Decoding | 2m 42s / 3m 22s"}}
+{"t": "2026-12-30T11:00:46", "elapsed_s": 178.697, "kind": "progress", "data": {"phase": "decoding", "progress": 89, "current_step": 60, "total_steps": 135, "status": "VAE Decoding | 2m 46s / 3m 16s"}}
+{"t": "2026-12-30T11:00:50", "elapsed_s": 182.608, "kind": "progress", "data": {"phase": "decoding", "progress": 90, "current_step": 75, "total_steps": 135, "status": "VAE Decoding | 2m 50s / 3m 12s"}}
+{"t": "2026-12-30T11:00:54", "elapsed_s": 186.491, "kind": "progress", "data": {"phase": "decoding", "progress": 91, "current_step": 90, "total_steps": 135, "status": "VAE Decoding | 2m 53s / 3m 09s"}}
+{"t": "2026-12-30T11:00:58", "elapsed_s": 190.156, "kind": "progress", "data": {"phase": "decoding", "progress": 92, "current_step": 105, "total_steps": 135, "status": "VAE Decoding | 2m 57s / 3m 07s"}}
+{"t": "2026-12-30T11:01:02", "elapsed_s": 193.83, "kind": "progress", "data": {"phase": "decoding", "progress": 93, "current_step": 120, "total_steps": 135, "status": "VAE Decoding | 3m 01s / 3m 06s"}}
+{"t": "2026-12-30T11:01:05", "elapsed_s": 197.501, "kind": "progress", "data": {"phase": "decoding", "progress": 95, "current_step": 135, "total_steps": 135, "status": "VAE Decoding | 3m 04s / 3m 04s"}}
+{"t": "2026-12-30T11:01:09", "elapsed_s": 201.008, "kind": "progress", "data": {"phase": "decoding", "progress": 90, "current_step": null, "total_steps": null, "status": "Decoding H3 Stereo Audio"}}
+{"t": "2026-12-30T11:01:18", "elapsed_s": 210.764, "kind": "progress", "data": {"phase": "inference", "progress": 15, "current_step": null, "total_steps": null, "status": "Saving File 2026-12-30-1...dal_description Stylized 3D ani.mp4"}}
+{"t": "2026-12-30T11:01:20", "elapsed_s": 212.416, "kind": "stream", "data": "[stdout] Video file saved to Path: outputs\\2026-12-30-11h01m18s_seed8102_integrated_multimodal_description Stylized 3D ani.mp4"}
+{"t": "2026-12-30T11:01:20", "elapsed_s": 212.418, "kind": "output", "data": null}
+{"t": "2026-12-30T11:01:20", "elapsed_s": 212.47, "kind": "completed", "data": "GenerationResult(success=True, generated_files=['C:\\\\pinokio\\\\api\\\\wan2gp-amd\\\\app\\\\outputs\\\\2026-12-30-11h01m18s_seed8102_integrated_multimodal_description Stylized 3D ani.mp4'], errors=[], total_tasks=1, successful_tasks=1, failed_tasks=0, artifacts=())"}
+{"t": "2026-12-30T11:01:20", "elapsed_s": 212.47, "kind": "summary", "data": {"tag": "CANAL2_H3_VIRADA", "pid": 10672, "success": true, "generated_files": ["C:\\pinokio\\api\\wan2gp-amd\\app\\outputs\\2026-12-30-11h01m18s_seed8102_integrated_multimodal_description Stylized 3D ani.mp4"], "errors": [], "cancelled": false, "elapsed_total_s": 212.5, "elapsed_submit_to_done_s": 203.2, "finished_at": "2026-12-30T11:01:20"}}

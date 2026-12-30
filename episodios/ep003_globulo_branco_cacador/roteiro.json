@@ -1,0 +1,665 @@
+{
+  "titulo": "O glóbulo branco que vira caçador",
+  "canal": "Canal 2",
+  "tema": "biologia microscópica",
+  "formato": "teste de tema novo (Passo 7): Loop de 4 Passos + preset microscopio + materiais orgânico/PBR",
+  "timeline": {
+    "modo": "narracao",
+    "pre_roll_s": 0.25,
+    "pos_roll_s": 0.7,
+    "pausa_entre_falas_s": 0.3,
+    "duracao_min_3d_s": 4.0,
+    "offset_h3_s": 0.15
+  },
+  "duracao_final_s": 41.9,
+  "fps_final": 30,
+  "resolucao_final": [
+    1280,
+    720
+  ],
+  "blocos": [
+    {
+      "nome": "ciclo1",
+      "alvo": "0:00–0:20",
+      "cenas": [
+        "gancho_h3",
+        "pergunta_3d",
+        "drible_h3",
+        "tamanho_3d"
+      ]
+    },
+    {
+      "nome": "ciclo2",
+      "alvo": "0:20–0:42",
+      "cenas": [
+        "parede_3d",
+        "engole_3d",
+        "final_3d",
+        "aberto_3d"
+      ]
+    }
+  ],
+  "cenas": [
+    {
+      "id": "gancho_h3",
+      "tipo": "h3",
+      "bloco": "ciclo1",
+      "passo_storytelling": "o_que_esta_em_jogo",
+      "tempo_max_cena_segundos": 4,
+      "arquivo": "clipes_h3/h3_sangue.mp4",
+      "duracao_s": 4.0,
+      "titulo": "Corrente sanguínea em disparada, glóbulo branco ao fundo (H3)",
+      "expectativa_A": "Dentro do sangue, está tudo calmo e sob controle.",
+      "subversao_B": "Uma bactéria acabou de invadir a corrente sanguínea.",
+      "inicio_s": 0.0,
+      "fim_s": 4.0,
+      "frames": 120
+    },
+    {
+      "id": "pergunta_3d",
+      "tipo": "3d",
+      "shot": "C",
+      "bloco": "ciclo1",
+      "passo_storytelling": "grande_pergunta",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "Quem caça a invasora?",
+      "textos": {
+        "tarja": "CANAL 2 · MICROSCÓPIO",
+        "rodape": "macrófagos patrulham os tecidos · NCBI"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "aberto",
+        "preset_luz": "microscopio",
+        "particulas": {
+          "visivel": true,
+          "velocidade": 0.7,
+          "fluxo": "dados",
+          "cor": [
+            1.0,
+            0.55,
+            0.45
+          ],
+          "tamanho": 0.05
+        },
+        "movimento_camera": "orbital_focus",
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#e6e1d4",
+            "escala": 1.5,
+            "material": "organico_fresnel",
+            "deslocamento": {
+              "amplitude": 0.05,
+              "frequencia": 2.2,
+              "velocidade": 1.0
+            }
+          },
+          "satelite": {
+            "textura": "cor",
+            "cor": "#69b84c",
+            "escala": 0.42,
+            "material": "pbr"
+          },
+          "setas": {
+            "gravidade": {
+              "visivel": false
+            }
+          },
+          "orbita": {
+            "R": 3.2,
+            "centro": [
+              0.7,
+              -0.3,
+              0
+            ],
+            "theta_inicio": 0.7,
+            "theta_vel": 0.45
+          }
+        },
+        "anotacoes": [
+          {
+            "classe": "vel",
+            "texto": "a caçadora se aproxima",
+            "direcao": "velocidade",
+            "extra": 0.35,
+            "dy": -26,
+            "t_in": 0.6,
+            "t_out": 4.4
+          }
+        ]
+      },
+      "inicio_s": 4.0,
+      "fim_s": 8.3,
+      "duracao_s": 4.3,
+      "frames": 129,
+      "fps": 30
+    },
+    {
+      "id": "drible_h3",
+      "tipo": "h3",
+      "bloco": "ciclo1",
+      "passo_storytelling": "drible",
+      "tempo_max_cena_segundos": 6,
+      "arquivo": "clipes_h3/h3_engolida.mp4",
+      "duracao_s": 5.5,
+      "titulo": "Glóbulo branco envolvendo uma bactéria com pseudópodes (H3)",
+      "expectativa_A": "O glóbulo branco ataca a bactéria com veneno, como um antibiótico.",
+      "subversao_B": "Ele não envenena nada: abraça a bactéria com a própria membrana e a engole inteira, viva.",
+      "inicio_s": 8.3,
+      "fim_s": 13.8,
+      "frames": 165
+    },
+    {
+      "id": "tamanho_3d",
+      "tipo": "3d",
+      "shot": "D",
+      "bloco": "ciclo1",
+      "passo_storytelling": "novo_gancho",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "Um gigante de 21 micrômetros",
+      "textos": {
+        "tarja": "CANAL 2 · MICROSCÓPIO",
+        "rodape": "tamanho do macrófago · ASU / NCBI"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "close",
+        "preset_luz": "microscopio",
+        "particulas": {
+          "visivel": true,
+          "velocidade": 0.7,
+          "fluxo": "dados",
+          "cor": [
+            1.0,
+            0.55,
+            0.45
+          ],
+          "tamanho": 0.05
+        },
+        "movimento_camera": "cut_zoom",
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#e6e1d4",
+            "escala": 1.5,
+            "material": "organico_fresnel",
+            "deslocamento": {
+              "amplitude": 0.05,
+              "frequencia": 2.2,
+              "velocidade": 1.0
+            }
+          },
+          "satelite": {
+            "textura": "cor",
+            "cor": "#69b84c",
+            "escala": 0.42,
+            "material": "pbr"
+          },
+          "setas": {
+            "gravidade": {
+              "visivel": false
+            }
+          },
+          "orbita": {
+            "R": 3.3,
+            "centro": [
+              -0.6,
+              -0.2,
+              0
+            ],
+            "theta_inicio": -0.8,
+            "theta_vel": 0.45
+          },
+          "camera": {
+            "pos_ini": [
+              0.4,
+              0.6,
+              7.6
+            ],
+            "pos_fim": [
+              0.7,
+              0.45,
+              7.2
+            ],
+            "look_ini": [
+              -0.3,
+              -0.15,
+              0
+            ],
+            "look_fim": [
+              -0.2,
+              -0.15,
+              0
+            ]
+          }
+        },
+        "pos": {
+          "dof": {
+            "visivel": true,
+            "abertura": 0.0006,
+            "maxblur": 0.006
+          }
+        }
+      },
+      "numeros_animados": [
+        {
+          "rotulo": "DIÂMETRO DO MACRÓFAGO",
+          "valor": 21,
+          "sufixo": " µm",
+          "casas": 0,
+          "t_inicio": 1.6,
+          "t_fim": 3.8
+        }
+      ],
+      "inicio_s": 13.8,
+      "fim_s": 20.3,
+      "duracao_s": 6.5,
+      "frames": 195,
+      "fps": 30
+    },
+    {
+      "id": "parede_3d",
+      "tipo": "3d",
+      "shot": "E",
+      "bloco": "ciclo2",
+      "passo_storytelling": "o_que_esta_em_jogo",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "A parede avança",
+      "textos": {
+        "tarja": "CANAL 2 · MICROSCÓPIO",
+        "rodape": "reconhecimento por receptores · NCBI"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "primeira_pessoa",
+        "preset_luz": "microscopio",
+        "particulas": {
+          "visivel": true,
+          "velocidade": 0.7,
+          "fluxo": "dados",
+          "cor": [
+            1.0,
+            0.55,
+            0.45
+          ],
+          "tamanho": 0.05
+        },
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#e6e1d4",
+            "escala": 1.5,
+            "material": "organico_fresnel",
+            "deslocamento": {
+              "amplitude": 0.05,
+              "frequencia": 2.2,
+              "velocidade": 1.0
+            }
+          },
+          "satelite": {
+            "textura": "cor",
+            "cor": "#69b84c",
+            "escala": 0.42,
+            "material": "pbr"
+          },
+          "setas": {
+            "gravidade": {
+              "visivel": false
+            }
+          },
+          "orbita": {
+            "R": 3.0,
+            "centro": [
+              0.0,
+              0.0,
+              0
+            ],
+            "theta_inicio": 1.1,
+            "theta_vel": 0.45
+          }
+        },
+        "anotacoes": [
+          {
+            "classe": "grav",
+            "texto": "receptores sentem a invasora",
+            "direcao": "gravidade",
+            "extra": 0.5,
+            "dy": -24,
+            "t_in": 0.7,
+            "t_out": 4.6
+          }
+        ]
+      },
+      "inicio_s": 20.3,
+      "fim_s": 25.1,
+      "duracao_s": 4.8,
+      "frames": 144,
+      "fps": 30
+    },
+    {
+      "id": "engole_3d",
+      "tipo": "3d",
+      "shot": "F",
+      "bloco": "ciclo2",
+      "passo_storytelling": "grande_pergunta",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "O que ele consegue engolir?",
+      "textos": {
+        "tarja": "CANAL 2 · MICROSCÓPIO",
+        "rodape": "fagocitose: partículas > 0,5 µm · StatPearls/NCBI"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "rasante",
+        "preset_luz": "microscopio",
+        "particulas": {
+          "visivel": true,
+          "velocidade": 0.7,
+          "fluxo": "dados",
+          "cor": [
+            1.0,
+            0.55,
+            0.45
+          ],
+          "tamanho": 0.05
+        },
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#e6e1d4",
+            "escala": 1.5,
+            "material": "organico_fresnel",
+            "deslocamento": {
+              "amplitude": 0.05,
+              "frequencia": 2.2,
+              "velocidade": 1.0
+            }
+          },
+          "satelite": {
+            "textura": "cor",
+            "cor": "#69b84c",
+            "escala": 0.42,
+            "material": "pbr"
+          },
+          "setas": {
+            "gravidade": {
+              "visivel": false
+            }
+          },
+          "orbita": {
+            "R": 3.3,
+            "centro": [
+              0.5,
+              -0.4,
+              0
+            ],
+            "theta_inicio": 2.4,
+            "theta_vel": -0.35
+          }
+        }
+      },
+      "numeros_animados": [
+        {
+          "rotulo": "ALVO MÍNIMO DA FAGOCITOSE",
+          "valor": 0.5,
+          "sufixo": " µm+",
+          "casas": 1,
+          "t_inicio": 1.8,
+          "t_fim": 4.0
+        }
+      ],
+      "inicio_s": 25.1,
+      "fim_s": 30.866667,
+      "duracao_s": 5.766666666666667,
+      "frames": 173,
+      "fps": 30
+    },
+    {
+      "id": "final_3d",
+      "tipo": "3d",
+      "shot": "G",
+      "bloco": "ciclo2",
+      "passo_storytelling": "drible",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "Engolida inteira",
+      "textos": {
+        "tarja": "CANAL 2 · MICROSCÓPIO",
+        "rodape": "fagossomo + lisossomo · NCBI",
+        "final": "engolida inteira, digerida por dentro.",
+        "final_html": "engolida inteira, <span class=\"amarelo\">digerida por dentro.</span>",
+        "banner_t_inicio": 2.8
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "aberto",
+        "preset_luz": "microscopio",
+        "particulas": {
+          "visivel": true,
+          "velocidade": 0.7,
+          "fluxo": "dados",
+          "cor": [
+            1.0,
+            0.55,
+            0.45
+          ],
+          "tamanho": 0.05
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 2.8
+        },
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#e6e1d4",
+            "escala": 1.5,
+            "material": "organico_fresnel",
+            "deslocamento": {
+              "amplitude": 0.05,
+              "frequencia": 2.2,
+              "velocidade": 1.0
+            }
+          },
+          "satelite": {
+            "textura": "cor",
+            "cor": "#69b84c",
+            "escala": 0.42,
+            "material": "pbr"
+          },
+          "setas": {
+            "gravidade": {
+              "visivel": false
+            }
+          },
+          "orbita": {
+            "R": 3.1,
+            "centro": [
+              -0.5,
+              -0.3,
+              0
+            ],
+            "theta_inicio": 0.5,
+            "theta_vel": -0.4
+          }
+        }
+      },
+      "expectativa_A": "Engolir é o fim da história: a bactéria só fica presa lá dentro.",
+      "subversao_B": "A bolha que a engoliu se funde a sacos de enzimas — e a bactéria é digerida por dentro.",
+      "inicio_s": 30.866667,
+      "fim_s": 36.633333,
+      "duracao_s": 5.766666666666667,
+      "frames": 173,
+      "fps": 30
+    },
+    {
+      "id": "aberto_3d",
+      "tipo": "3d",
+      "shot": "H",
+      "bloco": "ciclo2",
+      "passo_storytelling": "novo_gancho",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "Um glóbulo só?",
+      "textos": {
+        "tarja": "CANAL 2 · MICROSCÓPIO",
+        "rodape": "fontes na descrição"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "close",
+        "preset_luz": "microscopio",
+        "particulas": {
+          "visivel": true,
+          "velocidade": 0.7,
+          "fluxo": "dados",
+          "cor": [
+            1.0,
+            0.55,
+            0.45
+          ],
+          "tamanho": 0.05
+        },
+        "movimento_camera": "orbital_focus",
+        "overlay": {
+          "modo": "legenda",
+          "legenda_janela": [
+            0.4,
+            null,
+            0.35
+          ]
+        },
+        "universo": {
+          "corpo_central": {
+            "textura": "cor",
+            "cor": "#e6e1d4",
+            "escala": 1.5,
+            "material": "organico_fresnel",
+            "deslocamento": {
+              "amplitude": 0.05,
+              "frequencia": 2.2,
+              "velocidade": 1.0
+            }
+          },
+          "satelite": {
+            "textura": "cor",
+            "cor": "#69b84c",
+            "escala": 0.42,
+            "material": "pbr"
+          },
+          "setas": {
+            "gravidade": {
+              "visivel": false
+            }
+          },
+          "orbita": {
+            "R": 3.0,
+            "centro": [
+              0.4,
+              -0.3,
+              0
+            ],
+            "theta_inicio": 1.9,
+            "theta_vel": -0.45
+          }
+        }
+      },
+      "chamada": "Quantos invasores um glóbulo só aguenta? Comenta aí.",
+      "inicio_s": 36.633333,
+      "fim_s": 41.9,
+      "duracao_s": 5.266666666666667,
+      "frames": 158,
+      "fps": 30
+    }
+  ],
+  "narracao": [
+    {
+      "id": "g1",
+      "cena_id": "gancho_h3",
+      "texto": "Uma bactéria invadiu o seu sangue. Agora.",
+      "arquivo": "audio/g1.mp3",
+      "duracao_s": 3.36,
+      "offset_na_cena_s": 0.15,
+      "inicio_s": 0.15
+    },
+    {
+      "id": "g2",
+      "cena_id": "pergunta_3d",
+      "texto": "Quem vai caçar ela — antes que ela se multiplique?",
+      "arquivo": "audio/g2.mp3",
+      "duracao_s": 3.336,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 4.25
+    },
+    {
+      "id": "d1",
+      "cena_id": "drible_h3",
+      "texto": "Ela não recebe veneno. O glóbulo abraça a bactéria inteira — e a engole viva.",
+      "arquivo": "audio/d1.mp3",
+      "duracao_s": 5.088,
+      "offset_na_cena_s": 0.15,
+      "inicio_s": 8.45
+    },
+    {
+      "id": "c1",
+      "cena_id": "tamanho_3d",
+      "texto": "O caçador é um glóbulo branco de 21 micrômetros. Mas como ele engole algo inteiro?",
+      "arquivo": "audio/c1.mp3",
+      "duracao_s": 5.544,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 14.05
+    },
+    {
+      "id": "m1",
+      "cena_id": "parede_3d",
+      "texto": "Para a bactéria, a parede da célula está avançando sobre ela.",
+      "arquivo": "audio/m1.mp3",
+      "duracao_s": 3.84,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 20.55
+    },
+    {
+      "id": "v1",
+      "cena_id": "engole_3d",
+      "texto": "Ele só engole partículas maiores que meio micrômetro. E depois de engolir?",
+      "arquivo": "audio/v1.mp3",
+      "duracao_s": 4.8,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 25.35
+    },
+    {
+      "id": "f1",
+      "cena_id": "final_3d",
+      "texto": "A bolha que engoliu ela se funde a enzimas — e a bactéria é digerida por dentro.",
+      "arquivo": "audio/f1.mp3",
+      "duracao_s": 4.8,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 31.117
+    },
+    {
+      "id": "f2",
+      "cena_id": "aberto_3d",
+      "texto": "E quantos invasores um glóbulo só consegue engolir? Conta aí.",
+      "arquivo": "audio/f2.mp3",
+      "duracao_s": 4.296,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 36.883
+    }
+  ],
+  "musica": {
+    "arquivo": "audio/musica.wav",
+    "volume": 0.16,
+    "duracao_s": 41.9
+  }
+}

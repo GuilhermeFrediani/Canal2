@@ -1,0 +1,159 @@
+{
+  "modo": "narracao",
+  "parametros": {
+    "pre_roll_s": 0.25,
+    "pos_roll_s": 0.7,
+    "pausa_entre_falas_s": 0.3,
+    "duracao_min_3d_s": 4.0
+  },
+  "duracao_total_s": 40.333,
+  "total_frames_final": 1210,
+  "cenas": [
+    {
+      "id": "gancho_h3",
+      "tipo": "h3",
+      "inicio_s": 0.0,
+      "fim_s": 4.0,
+      "duracao_s": 4.0,
+      "frames_3d": null,
+      "falas": [
+        "g1"
+      ]
+    },
+    {
+      "id": "gancho_3d",
+      "tipo": "3d",
+      "inicio_s": 4.0,
+      "fim_s": 8.0,
+      "duracao_s": 4.0,
+      "frames_3d": 120,
+      "falas": [
+        "g2"
+      ]
+    },
+    {
+      "id": "drible_h3",
+      "tipo": "h3",
+      "inicio_s": 8.0,
+      "fim_s": 13.0,
+      "duracao_s": 5.0,
+      "frames_3d": null,
+      "falas": [
+        "d1"
+      ]
+    },
+    {
+      "id": "velocidade_3d",
+      "tipo": "3d",
+      "inicio_s": 13.0,
+      "fim_s": 19.666667,
+      "duracao_s": 6.666666666666667,
+      "frames_3d": 200,
+      "falas": [
+        "c1"
+      ]
+    },
+    {
+      "id": "curva_3d",
+      "tipo": "3d",
+      "inicio_s": 19.666667,
+      "fim_s": 25.433333,
+      "duracao_s": 5.766666666666667,
+      "frames_3d": 173,
+      "falas": [
+        "m1"
+      ]
+    },
+    {
+      "id": "queda_3d",
+      "tipo": "3d",
+      "inicio_s": 25.433333,
+      "fim_s": 30.533333,
+      "duracao_s": 5.1,
+      "frames_3d": 153,
+      "falas": [
+        "v1"
+      ]
+    },
+    {
+      "id": "final_3d",
+      "tipo": "3d",
+      "inicio_s": 30.533333,
+      "fim_s": 35.0,
+      "duracao_s": 4.466666666666667,
+      "frames_3d": 134,
+      "falas": [
+        "f1"
+      ]
+    },
+    {
+      "id": "aberto_3d",
+      "tipo": "3d",
+      "inicio_s": 35.0,
+      "fim_s": 40.333333,
+      "duracao_s": 5.333333333333333,
+      "frames_3d": 160,
+      "falas": [
+        "f2"
+      ]
+    }
+  ],
+  "falas": [
+    {
+      "id": "g1",
+      "cena_id": "gancho_h3",
+      "inicio_s": 0.15,
+      "fim_s": 3.966,
+      "duracao_s": 3.816
+    },
+    {
+      "id": "g2",
+      "cena_id": "gancho_3d",
+      "inicio_s": 4.25,
+      "fim_s": 7.106,
+      "duracao_s": 2.856
+    },
+    {
+      "id": "d1",
+      "cena_id": "drible_h3",
+      "inicio_s": 8.15,
+      "fim_s": 12.422,
+      "duracao_s": 4.272
+    },
+    {
+      "id": "c1",
+      "cena_id": "velocidade_3d",
+      "inicio_s": 13.25,
+      "fim_s": 18.962,
+      "duracao_s": 5.712
+    },
+    {
+      "id": "m1",
+      "cena_id": "curva_3d",
+      "inicio_s": 19.917,
+      "fim_s": 24.717,
+      "duracao_s": 4.8
+    },
+    {
+      "id": "v1",
+      "cena_id": "queda_3d",
+      "inicio_s": 25.683,
+      "fim_s": 29.811,
+      "duracao_s": 4.128
+    },
+    {
+      "id": "f1",
+      "cena_id": "final_3d",
+      "inicio_s": 30.783,
+      "fim_s": 34.287,
+      "duracao_s": 3.504
+    },
+    {
+      "id": "f2",
+      "cena_id": "aberto_3d",
+      "inicio_s": 35.25,
+      "fim_s": 39.618,
+      "duracao_s": 4.368
+    }
+  ]
+}

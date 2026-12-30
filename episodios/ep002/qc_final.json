@@ -1,0 +1,43 @@
+{
+  "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\final.mp4",
+  "sha256": "1F8CB68DA309FDB86FDF431DC8F00485954484E1D1D1CEC8F53B490D0026D05D",
+  "ok": true,
+  "checks": {
+    "resolucao": true,
+    "fps": true,
+    "codec_video_h264": true,
+    "pix_fmt_yuv420p": true,
+    "frames": true,
+    "duracao_video": true,
+    "duracao_container": true,
+    "audio_presente": true,
+    "codec_audio_aac": true,
+    "audio_loudness_ok": true
+  },
+  "esperado": {
+    "largura": 1280,
+    "altura": 720,
+    "fps": 30,
+    "frames": 10288,
+    "tolerancia_frames": 1,
+    "duracao_video_s": 342.933
+  },
+  "medido": {
+    "largura": 1280,
+    "altura": 720,
+    "fps": 30.0,
+    "frames": 10288,
+    "duracao_video_s": 342.933,
+    "duracao_container_s": 342.933,
+    "tamanho_mb": 182.99,
+    "video_codec": "h264",
+    "video_profile": "High",
+    "pix_fmt": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "audio_mean_db": -19.9,
+    "audio_max_db": -3.0,
+    "bit_rate_kbps": 4268.9
+  }
+}

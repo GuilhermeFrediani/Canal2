@@ -1,0 +1,7 @@
+wgp_config=C:\pinokio\api\wan2gp-amd\app\wgp_config.json
+wgp_config_sha256_antes=0919CF4875E04360AC129B00E232EB16B0C9D07F151F425541FF93975522E806
+wgp_config_sha256_depois=0919CF4875E04360AC129B00E232EB16B0C9D07F151F425541FF93975522E806
+gen_test_sha256=3FEA3EA8B803C61ABB0FC8D189595A32E0CC3A962A87D73C011E4DFF99BCD08D
+python_wangp=C:\pinokio\api\wan2gp-amd\app\env\Scripts\python.exe
+settings=<RAIZ_DO_PROJETO>\episodios\ep003_globulo_branco_cacador\clipes_h3\h3_settings2.json
+tag=CANAL2_H3_ENGOLIDA

@@ -1,0 +1,56 @@
+{
+  "C": {
+    "frames": 120,
+    "segundos": 6.39,
+    "fps_medio": 18.78,
+    "inicio": 4.0,
+    "duracao_s": 4.0,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep001_v2_por_que_a_lua_nao_cai_refeito\\clipes_3d\\3d_C.mp4"
+  },
+  "D": {
+    "frames": 200,
+    "segundos": 9.85,
+    "fps_medio": 20.31,
+    "inicio": 13.0,
+    "duracao_s": 6.666666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep001_v2_por_que_a_lua_nao_cai_refeito\\clipes_3d\\3d_D.mp4"
+  },
+  "E": {
+    "frames": 173,
+    "segundos": 7.98,
+    "fps_medio": 21.67,
+    "inicio": 19.666667,
+    "duracao_s": 5.766666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep001_v2_por_que_a_lua_nao_cai_refeito\\clipes_3d\\3d_E.mp4"
+  },
+  "F": {
+    "frames": 153,
+    "segundos": 7.46,
+    "fps_medio": 20.51,
+    "inicio": 25.433333,
+    "duracao_s": 5.1,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep001_v2_por_que_a_lua_nao_cai_refeito\\clipes_3d\\3d_F.mp4"
+  },
+  "G": {
+    "frames": 134,
+    "segundos": 6.06,
+    "fps_medio": 22.11,
+    "inicio": 30.533333,
+    "duracao_s": 4.466666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep001_v2_por_que_a_lua_nao_cai_refeito\\clipes_3d\\3d_G.mp4"
+  },
+  "total_segundos": 45.63,
+  "modo": "video_pipe",
+  "backend": "gpu",
+  "angle": "d3d11",
+  "webgl": "ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "captura": "cdp_png_rapido",
+  "H": {
+    "frames": 160,
+    "segundos": 6.32,
+    "fps_medio": 25.3,
+    "inicio": 35.0,
+    "duracao_s": 5.333333333333333,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep001_v2_por_que_a_lua_nao_cai_refeito\\clipes_3d\\3d_H.mp4"
+  }
+}

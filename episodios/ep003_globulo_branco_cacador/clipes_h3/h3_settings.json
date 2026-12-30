@@ -1,0 +1,19 @@
+{
+  "model_type": "minimax_h3_fl2va_pruned",
+  "num_inference_steps": 4,
+  "resolution": "864x480",
+  "force_fps": 24,
+  "seed": 9301,
+  "guidance_scale": 1,
+  "flow_shift": 12,
+  "skip_steps_cache_type": "",
+  "audio_prompt_type": "",
+  "activated_loras": ["https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/main/loras/minimax_h3_pi_4step_lora_bf16.safetensors"],
+  "loras_multipliers": "1.0",
+  "config": "gguf_q4_k_m",
+  "video_length": "6s",
+  "prompt": "integrated_multimodal_description: Stylized 3D animated film, Pixar-style microscopic journey inside a blood vessel, rich colors, soft volumetric light rays through dark red plasma. EN: The camera rushes forward through a torrent of stylized red blood cells, smooth biconcave discs streaming past on all sides. A small glowing green rod-shaped bacterium drifts ahead in the current, and in the far background a huge pale white amoeba-like immune cell looms, slowly pulsing. [Shot 1] Fast continuous cinematic flight through the bloodstream, red cells whooshing past, the green bacterium tumbling ahead, the giant white cell approaching in the distance. AT END: the white cell grows larger in frame as the bacterium drifts toward it.\noverall_soundscape: Deep rushing flow, soft heartbeat-like pulses.\nnon_diegetic_music: N/A",
+  "_tag": "CANAL2_H3_SANGUE",
+  "_episodio": "ep003 - O glóbulo branco que vira caçador (gancho)",
+  "_origem": "Passo 7: teste de tema novo (biologia microscópica); clipe 1 de 2"
+}

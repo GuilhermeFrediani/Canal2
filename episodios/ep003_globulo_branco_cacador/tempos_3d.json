@@ -1,0 +1,56 @@
+{
+  "C": {
+    "frames": 129,
+    "segundos": 6.94,
+    "fps_medio": 18.57,
+    "inicio": 4.0,
+    "duracao_s": 4.3,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\clipes_3d\\3d_C.mp4"
+  },
+  "D": {
+    "frames": 195,
+    "segundos": 9.91,
+    "fps_medio": 19.68,
+    "inicio": 13.8,
+    "duracao_s": 6.5,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\clipes_3d\\3d_D.mp4"
+  },
+  "E": {
+    "frames": 144,
+    "segundos": 7.1,
+    "fps_medio": 20.28,
+    "inicio": 20.3,
+    "duracao_s": 4.8,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\clipes_3d\\3d_E.mp4"
+  },
+  "F": {
+    "frames": 173,
+    "segundos": 8.56,
+    "fps_medio": 20.21,
+    "inicio": 25.1,
+    "duracao_s": 5.766666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\clipes_3d\\3d_F.mp4"
+  },
+  "G": {
+    "frames": 173,
+    "segundos": 7.92,
+    "fps_medio": 21.83,
+    "inicio": 30.866667,
+    "duracao_s": 5.766666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\clipes_3d\\3d_G.mp4"
+  },
+  "H": {
+    "frames": 158,
+    "segundos": 6.27,
+    "fps_medio": 25.21,
+    "inicio": 36.633333,
+    "duracao_s": 5.266666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\clipes_3d\\3d_H.mp4"
+  },
+  "total_segundos": 49.7,
+  "modo": "video_pipe",
+  "backend": "gpu",
+  "angle": "d3d11",
+  "webgl": "ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "captura": "cdp_png_rapido"
+}

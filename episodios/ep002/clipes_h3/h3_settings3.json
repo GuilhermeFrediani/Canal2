@@ -1,0 +1,21 @@
+{
+  "model_type": "minimax_h3_fl2va_pruned",
+  "num_inference_steps": 4,
+  "resolution": "864x480",
+  "force_fps": 24,
+  "seed": 8103,
+  "guidance_scale": 1,
+  "flow_shift": 12,
+  "skip_steps_cache_type": "",
+  "audio_prompt_type": "",
+  "activated_loras": [
+    "https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/main/loras/minimax_h3_pi_4step_lora_bf16.safetensors"
+  ],
+  "loras_multipliers": "1.0",
+  "config": "gguf_q4_k_m",
+  "video_length": "5s",
+  "prompt": "integrated_multimodal_description: Stylized 3D animated film, Pixar-style cinematic space scene, rich colors, soft volumetric sunlight, deep starfield, dust particles. EN: Above a young stylized cartoon Earth with glowing blue oceans and volcanic orange coastlines, a dense ring of glowing molten debris orbits the planet. Hundreds of luminous rock fragments drift and merge together, slowly coalescing into a small stylized cartoon Moon with soft grey craters, its surface glowing warm orange from residual heat as it assembles. Camera in a slow cinematic orbit around the forming Moon: debris streams converge from all sides, sparks trailing, the young Moon growing brighter at the center. [Shot 1] Slow continuous cinematic orbit around the coalescing debris ring, fragments merging, warm glow intensifying, a sense of birth. AT END: the young Moon shines whole, debris ring thinning, Earth glowing below.\noverall_soundscape: Soft deep space shimmer, gentle resonant hum as fragments merge.\nnon_diegetic_music: N/A",
+  "_tag": "CANAL2_H3",
+  "_episodio": "ep002 - E se a água dos seus oceanos não veio daqui? (virada 2 - Lua se formando)",
+  "_origem": "Passo 3: primeiro episódio longo do Canal 2 (teste); clipe 3 de 3 (opcional)"
+}

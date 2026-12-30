@@ -1,0 +1,24 @@
+{
+  "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep001_v2_por_que_a_lua_nao_cai_refeito\\fontes.json",
+  "ok": true,
+  "fontes": 2,
+  "afirmacoes": 4,
+  "erros": [],
+  "avisos": [
+    "afirmacoes[2] (A3): status 'a_revisar' (nao verificado)"
+  ],
+  "checagem_urls": [
+    {
+      "fonte": "F1",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "http": 200,
+      "ok": true
+    },
+    {
+      "fonte": "F2",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "http": 200,
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿exit=0
+wallclock_s=265.1
+inicio=13:23:21
+fim=13:27:46

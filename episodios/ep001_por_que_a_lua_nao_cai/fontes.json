@@ -1,0 +1,78 @@
+{
+  "episodio": "ep001_por_que_a_lua_nao_cai",
+  "titulo": "Por que a Lua não cai?",
+  "atualizado_em": "2026-12-29",
+  "nota": "Conferência das afirmações do piloto de 20 s. F1/F2 são fontes oficiais da NASA. A4 é um valor derivado (não publicado diretamente) e ficou marcado como 'a_revisar' por causa da unidade no card do vídeo; o piloto aprovado não foi alterado.",
+  "fontes": [
+    {
+      "id": "F1",
+      "titulo": "Moon Facts — Earth's Moon",
+      "autores": "NASA Science",
+      "ano": null,
+      "veiculo": "NASA Science (Heliophysics/Planetary Science)",
+      "tipo": "institucional",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Texto conferido: 'The Moon is an average of 238,855 miles (384,400 kilometers) away.'"
+    },
+    {
+      "id": "F2",
+      "titulo": "Moon Fact Sheet",
+      "autores": "NASA Goddard Space Flight Center (NSSDC)",
+      "ano": null,
+      "veiculo": "NASA Space Science Data Coordinated Archive",
+      "tipo": "dados_oficiais",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Tabela conferida: Semimajor axis 0.3844e6 km; Revolution period (days) 27.3217; Synodic period 29.53; Mean orbital velocity 1.022 km/s (= 3.679,2 km/h)."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "A1",
+      "afirmacao": "A Lua está a cerca de 384.400 km da Terra (distância média).",
+      "valor": "384400",
+      "unidade": "km",
+      "cena_id": "cena1",
+      "falas": ["n1"],
+      "fontes": ["F1", "F2"],
+      "status": "verificado",
+      "observacao": "F1 traz 238.855 milhas (384.400 km); F2 traz semi-eixo maior 0,3844 milhão de km. Card do vídeo: 384.400 km."
+    },
+    {
+      "id": "A2",
+      "afirmacao": "Uma volta completa da Lua ao redor da Terra leva cerca de 27,3 dias (período sideral).",
+      "valor": "27,3",
+      "unidade": "dias",
+      "cena_id": "cena3",
+      "falas": ["n3"],
+      "fontes": ["F2"],
+      "status": "verificado",
+      "observacao": "F2: Revolution period 27,3217 dias (arredondado para 27,3). O período sinódico (fases da Lua) é 29,53 dias — não confundir."
+    },
+    {
+      "id": "A3",
+      "afirmacao": "A velocidade orbital média da Lua é de cerca de 3.680 km/h.",
+      "valor": "3680",
+      "unidade": "km/h",
+      "cena_id": "cena3",
+      "falas": ["n2"],
+      "fontes": ["F2"],
+      "status": "verificado",
+      "observacao": "F2: 1,022 km/s; 1,022 × 3,6 = 3.679,2 km/h, arredondado para 3.680 km/h."
+    },
+    {
+      "id": "A4",
+      "afirmacao": "A cada segundo a Lua 'cai' cerca de 1,5 mm em direção à Terra; card do piloto mostra 'queda em direção à Terra: 1,5 mm/s'.",
+      "valor": "1,5",
+      "unidade": "mm/s (card) / mm no 1º segundo (fala)",
+      "cena_id": "cena3",
+      "falas": ["n1"],
+      "fontes": ["F2"],
+      "status": "a_revisar",
+      "observacao": "Valor DERIVADO de F2, não publicado como '1,5 mm/s': com v=1.022 m/s e R=384.400 km, a aceleração centrípeta é v²/R = 2,72 mm/s²; a distância 'caída' no 1º segundo é ½·a·t² = 1,36 mm (por isso 'quase 1,5 mm' é uma aproximação didática) e a velocidade em direção à Terra após 1 s é 2,72 mm/s. O card '1,5 mm/s' mistura distância por segundo com velocidade. Revisar texto/card em futura regravação do ep001 (o piloto aprovado foi preservado)."
+    }
+  ]
+}

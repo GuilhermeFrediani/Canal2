@@ -1,0 +1,159 @@
+{
+  "modo": "narracao",
+  "parametros": {
+    "pre_roll_s": 0.25,
+    "pos_roll_s": 0.7,
+    "pausa_entre_falas_s": 0.3,
+    "duracao_min_3d_s": 4.0
+  },
+  "duracao_total_s": 41.9,
+  "total_frames_final": 1257,
+  "cenas": [
+    {
+      "id": "gancho_h3",
+      "tipo": "h3",
+      "inicio_s": 0.0,
+      "fim_s": 4.0,
+      "duracao_s": 4.0,
+      "frames_3d": null,
+      "falas": [
+        "g1"
+      ]
+    },
+    {
+      "id": "pergunta_3d",
+      "tipo": "3d",
+      "inicio_s": 4.0,
+      "fim_s": 8.3,
+      "duracao_s": 4.3,
+      "frames_3d": 129,
+      "falas": [
+        "g2"
+      ]
+    },
+    {
+      "id": "drible_h3",
+      "tipo": "h3",
+      "inicio_s": 8.3,
+      "fim_s": 13.8,
+      "duracao_s": 5.5,
+      "frames_3d": null,
+      "falas": [
+        "d1"
+      ]
+    },
+    {
+      "id": "tamanho_3d",
+      "tipo": "3d",
+      "inicio_s": 13.8,
+      "fim_s": 20.3,
+      "duracao_s": 6.5,
+      "frames_3d": 195,
+      "falas": [
+        "c1"
+      ]
+    },
+    {
+      "id": "parede_3d",
+      "tipo": "3d",
+      "inicio_s": 20.3,
+      "fim_s": 25.1,
+      "duracao_s": 4.8,
+      "frames_3d": 144,
+      "falas": [
+        "m1"
+      ]
+    },
+    {
+      "id": "engole_3d",
+      "tipo": "3d",
+      "inicio_s": 25.1,
+      "fim_s": 30.866667,
+      "duracao_s": 5.766666666666667,
+      "frames_3d": 173,
+      "falas": [
+        "v1"
+      ]
+    },
+    {
+      "id": "final_3d",
+      "tipo": "3d",
+      "inicio_s": 30.866667,
+      "fim_s": 36.633333,
+      "duracao_s": 5.766666666666667,
+      "frames_3d": 173,
+      "falas": [
+        "f1"
+      ]
+    },
+    {
+      "id": "aberto_3d",
+      "tipo": "3d",
+      "inicio_s": 36.633333,
+      "fim_s": 41.9,
+      "duracao_s": 5.266666666666667,
+      "frames_3d": 158,
+      "falas": [
+        "f2"
+      ]
+    }
+  ],
+  "falas": [
+    {
+      "id": "g1",
+      "cena_id": "gancho_h3",
+      "inicio_s": 0.15,
+      "fim_s": 3.51,
+      "duracao_s": 3.36
+    },
+    {
+      "id": "g2",
+      "cena_id": "pergunta_3d",
+      "inicio_s": 4.25,
+      "fim_s": 7.586,
+      "duracao_s": 3.336
+    },
+    {
+      "id": "d1",
+      "cena_id": "drible_h3",
+      "inicio_s": 8.45,
+      "fim_s": 13.538,
+      "duracao_s": 5.088
+    },
+    {
+      "id": "c1",
+      "cena_id": "tamanho_3d",
+      "inicio_s": 14.05,
+      "fim_s": 19.594,
+      "duracao_s": 5.544
+    },
+    {
+      "id": "m1",
+      "cena_id": "parede_3d",
+      "inicio_s": 20.55,
+      "fim_s": 24.39,
+      "duracao_s": 3.84
+    },
+    {
+      "id": "v1",
+      "cena_id": "engole_3d",
+      "inicio_s": 25.35,
+      "fim_s": 30.15,
+      "duracao_s": 4.8
+    },
+    {
+      "id": "f1",
+      "cena_id": "final_3d",
+      "inicio_s": 31.117,
+      "fim_s": 35.917,
+      "duracao_s": 4.8
+    },
+    {
+      "id": "f2",
+      "cena_id": "aberto_3d",
+      "inicio_s": 36.883,
+      "fim_s": 41.179,
+      "duracao_s": 4.296
+    }
+  ]
+}

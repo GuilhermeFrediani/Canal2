@@ -1,0 +1,95 @@
+{
+  "episodio": "ep001_v2_por_que_a_lua_nao_cai_refeito",
+  "titulo": "Por que a Lua não cai? (refeito)",
+  "atualizado_em": "2026-12-30",
+  "nota": "Uma entrada por fonte; uma entrada por afirmacao/numero do roteiro. status: verificado | a_revisar | descartado.",
+  "fontes": [
+    {
+      "id": "F1",
+      "titulo": "Moon Facts — Earth's Moon",
+      "autores": "NASA Science",
+      "ano": null,
+      "veiculo": "NASA Science (Heliophysics/Planetary Science)",
+      "tipo": "institucional",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Texto conferido: 'The Moon is an average of 238,855 miles (384,400 kilometers) away.'"
+    },
+    {
+      "id": "F2",
+      "titulo": "Moon Fact Sheet",
+      "autores": "NASA Goddard Space Flight Center (NSSDC)",
+      "ano": null,
+      "veiculo": "NASA Space Science Data Coordinated Archive",
+      "tipo": "dados_oficiais",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+      "doi": "",
+      "acessado_em": "2026-12-29",
+      "notas": "Tabela conferida: Semimajor axis 0.3844e6 km; Revolution period (days) 27.3217; Synodic period 29.53; Mean orbital velocity 1.022 km/s (= 3.679,2 km/h)."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "A1",
+      "afirmacao": "A distância média Terra–Lua é de cerca de 384.400 km.",
+      "valor": "384400",
+      "unidade": "km",
+      "cena_id": "curva_3d",
+      "falas": [
+        "m1"
+      ],
+      "fontes": [
+        "F1",
+        "F2"
+      ],
+      "status": "verificado",
+      "observacao": "Mesmo valor do ep001 (NASA Science; NSSDC)."
+    },
+    {
+      "id": "A2",
+      "afirmacao": "A velocidade orbital média da Lua é de 1,022 km/s, ou seja, 3.679 km/h.",
+      "valor": "3679",
+      "unidade": "km/h",
+      "cena_id": "velocidade_3d",
+      "falas": [
+        "c1"
+      ],
+      "fontes": [
+        "F2"
+      ],
+      "status": "verificado",
+      "observacao": "1,022 km/s x 3600 = 3.679,2 km/h, arredondado uma vez para 3.679 no card e na fala."
+    },
+    {
+      "id": "A3",
+      "afirmacao": "No primeiro segundo, a Lua cai em direção à Terra cerca de 1,4 mm (1,36 mm).",
+      "valor": "1,4",
+      "unidade": "mm no 1º segundo",
+      "cena_id": "curva_3d",
+      "falas": [
+        "m1"
+      ],
+      "fontes": [
+        "F2"
+      ],
+      "status": "a_revisar",
+      "observacao": "Derivado: a=v²/R=2,72 mm/s²; d=½at²=1,36 mm ≈ 1,4 mm. Sem unidade /s (correção do card A4 do ep001)."
+    },
+    {
+      "id": "A4",
+      "afirmacao": "A volta completa da Lua leva 27,3 dias (período sideral 27,3217 dias).",
+      "valor": "27,3",
+      "unidade": "dias",
+      "cena_id": "queda_3d",
+      "falas": [
+        "v1"
+      ],
+      "fontes": [
+        "F2"
+      ],
+      "status": "verificado",
+      "observacao": "Período sideral da tabela NSSDC, arredondado a uma casa."
+    }
+  ]
+}

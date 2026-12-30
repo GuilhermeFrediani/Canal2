@@ -1,0 +1,41 @@
+# MANIFEST SHA256 - Passo 6 (30/12/2026)
+# Gerado em: 2026-12-30 13:13:44
+# Raiz: <RAIZ_DO_PROJETO>
+# Escopo: arquitetura modular cenas3d/ + Loop de 4 Passos no schema/validador/guia/modelo;
+#   piloto v2 reestruturado no loop (H3 novo no drible). ep001 aprovado continua pixel-identico.
+
+## Motor modular e pipeline
+8568DB740BDA351E168650F25E7A924CD38CCBD9819A45619D54A14A209EEC21  motor3d/cena.js  (integracao dos modulos; passes DOF/Afterimage opcionais; pedras instanciadas)
+890B4FA0F88791C8BB3F523210ACFF20FF00861F2AC6A2E9534D06ADD0356EBF  motor3d/cenas3d/materiais.js  (NOVO: Fresnel, PBR, organico (SSS aprox.), deslocamento procedural)
+A1629F7E69E0E3AD4236CF658AC05B4A83533E20DFBCD1C8D8841F48712F9266  motor3d/cenas3d/iluminacao.js  (NOVO: presets cosmico/microscopio/estudio_tech/laboratorio)
+CA691DBF9A546238DE90C32050553594EFF05AFDE3977FE8C312E69030EBDC02  motor3d/cenas3d/cameras.js  (NOVO: spring, presets de angulo, flythrough/orbital_focus/cut_zoom)
+E7D756573ECEE4FFE1314C8FE622F9F5C44D4E3842AA32C62427C640CAB5E71A  motor3d/cenas3d/particulas.js  (NOVO: fluxos deriva/chuva/dados deterministicos)
+211D4F0324F7A58025E947B65BD29195F733C82361EC643203423DDB39F87A8B  pipeline/revisar_roteiro.py  (Loop de 4 Passos + regras Passo 5)
+
+## Piloto refeito ep001_v2 (Loop de 4 Passos)
+8D45F17AD8498C8F53E5ED5574FAA38D31A1516A9092F6BB1EE5708B7544FD5A  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/final.mp4  (40,333 s, QC OK, validador limpo)
+55C83089AF707FC7C788A75958CC9D98DE376949981F749ACFF13BF2F66ABC04  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/roteiro.json
+DD7CCF776DB095838DEC3E558739F0DF15A1644438EE1392CF15D012C411675F  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/gerar_roteiro.py  (Loop de 4 Passos: 2 ciclos, H3 no que-esta-em-jogo e no drible)
+65EA800C7001F603DDF1F5123BE880CAE2E6A032CC75E40F8107DB18035EBAF4  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/fontes.json
+6F8DE7956213A6C4973BE591765A99158C7EA83CFFF4F9945E789A46037AD3AE  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/qc_final.json  (QC OK)
+890A569FAB1E0374F6A6823020AF5CE7BE836981C3F25272C5A48BC007D77D86  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/timeline.json
+DFB2487D164216E9CA7B2AAC75F22CBAE3059FEA8CAD0F31E47A4B49B9244ECA  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/clipes_h3/h3_drible.mp4  (NOVO: H3 do drible (seed 9201))
+4F9BA7E7C2CD2F26BFCF03E0B33CF62DB22673072090543696E8A14C58516C1F  episodios/ep001_v2_por_que_a_lua_nao_cai_refeito/clipes_h3/h3_settings_drible.json
+
+## Documentacao
+DCF2BB85499ADF0E3D25AAAC5DA66E79D4371ADD65EF42745D2E1CFFFC49F0CD  docs/TECNICAS_3D.md  (NOVO: matriz quando usar/evitar cada tecnica)
+BAA2C03651C434EBC2BBBDD408D8A60A7FAF6EAD67BC550F92CA5760D9FA9B26  docs/GUIA_EDITORIAL.md  (Loop de 4 Passos obrigatorio + campos novos)
+454D561B2C520C5E58606B9249CD56DF658097AE5551A2C1EBFC9B9151DBC448  docs/README.md
+AEBF4A49F2CD93FE6DACD5424AF48AE0DF754B79175EF7AAF147CA81CAB531A4  docs/exemplos/roteiro_episodio_narracao.json  (Loop de 4 Passos (9 cenas); validador limpo)
+AE4E402BCF2D0678768A6CB760FC06BB80E28C2BC7E95966C86409C05F7D64E5  docs/exemplos/amostras_tipos/exemplo_microscopio_K.png  (teste dos modulos (sintetico Passo 6))
+4451AF9100E46A4FD76DC22AB3E59515DBD7B7CDEDB6F81185B4DB1871F441E9  docs/exemplos/amostras_tipos/exemplo_estudio_L.png  (teste dos modulos (sintetico Passo 6))
+82E4827CC5B5D0A45E0A2BE976BA8D2CA0DA564740368C5B6207E3C63F49C11E  README.md
+
+## Referencias intocadas
+243A2E9A95334E4750CACE5744CD2035E3AD3DBE2452FFC2942F89F8D80783EC  episodios/ep001_por_que_a_lua_nao_cai/final.mp4  (aprovado; regressao 420/420 pixel-identica)
+1F8CB68DA309FDB86FDF431DC8F00485954484E1D1D1CEC8F53B490D0026D05D  episodios/ep002/final.mp4  (intocado)
+3FEA3EA8B803C61ABB0FC8D189595A32E0CC3A962A87D73C011E4DFF99BCD08D  pipeline/gen_test.py  (copia fiel; nao editar)
+
+## Ambiente
+0919CF4875E04360AC129B00E232EB16B0C9D07F151F425541FF93975522E806  C:\pinokio\api\wan2gp-amd\app\wgp_config.json  (somente leitura; nao alterado)
+B063DD41F8A92F60072441BEC71D17EB9D5D8551555D7BEEEC146CCFE72EEE12  REGISTRO_DO_PROJETO.md  (hash pos-escrita)

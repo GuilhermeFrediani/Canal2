@@ -1,0 +1,80 @@
+{
+  "canal": "Canal 2",
+  "idioma": "pt-BR",
+  "episodio_padrao": "ep001_por_que_a_lua_nao_cai",
+  "video": {
+    "largura": 1280,
+    "altura": 720,
+    "fps": 30,
+    "codec": "libx264",
+    "preset": "medium",
+    "crf": 16,
+    "pix_fmt": "yuv420p"
+  },
+  "audio": {
+    "voz": "pt-BR-FranciscaNeural",
+    "rate": "+12%",
+    "volume_narracao": 1.18,
+    "volume_musica": 0.16,
+    "taxa_amostragem": 44100,
+    "bitrate_aac": "192k",
+    "limiter": 0.95
+  },
+  "motor3d": {
+    "url_pagina": "/motor3d/index.html",
+    "chromium": null,
+    "porta": 8765,
+    "largura": 1280,
+    "altura": 720,
+    "fps": 30,
+    "backend_padrao": "gpu",
+    "gpu_angle": "d3d11",
+    "modo_gravacao": "video",
+    "captura_png_rapida": true,
+    "args_base": [
+      "--no-sandbox",
+      "--hide-scrollbars",
+      "--force-device-scale-factor=1",
+      "--disable-gpu-vsync"
+    ],
+    "args_gpu": [
+      "--enable-gpu",
+      "--enable-webgl",
+      "--ignore-gpu-blocklist",
+      "--use-gl=angle",
+      "--use-angle=d3d11",
+      "--enable-gpu-rasterization",
+      "--disable-software-rasterizer"
+    ],
+    "args_swiftshader": [
+      "--use-angle=swiftshader",
+      "--enable-unsafe-swiftshader",
+      "--ignore-gpu-blocklist"
+    ],
+    "amostras_teste": [
+      ["A", 0.8],
+      ["A", 3.4],
+      ["A", 6.5],
+      ["B", 1.0],
+      ["B", 5.8]
+    ]
+  },
+  "h3": {
+    "python_wangp": "C:\\pinokio\\api\\wan2gp-amd\\app\\env\\Scripts\\python.exe",
+    "app_root": "C:\\pinokio\\api\\wan2gp-amd\\app",
+    "model_type": "minimax_h3_fl2va_pruned",
+    "resolucao": "864x480",
+    "fps": 24,
+    "passos": 4,
+    "video_length": "6s",
+    "guidance_scale": 1,
+    "flow_shift": 12,
+    "config": "gguf_q4_k_m",
+    "lora_pi_4step": "https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/main/loras/minimax_h3_pi_4step_lora_bf16.safetensors",
+    "nota": "Valores de referencia. Cada clipe tem seu proprio h3_settings.json na pasta clipes_h3 do episodio. O harness e pipeline/gen_test.py (copia fiel do original; nao editar)."
+  },
+  "observacoes": [
+    "wgp_config.json de producao (Pinokio) e somente leitura para este projeto.",
+    "Os modelos do WanGP/Pinokio ficam compartilhados onde estao; o Canal2 so guarda scripts, cenas, dados e saidas."
+  ]
+}

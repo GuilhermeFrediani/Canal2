@@ -1,0 +1,123 @@
+{
+  "episodio": "ep003_globulo_branco_cacador",
+  "titulo": "O glóbulo branco que vira caçador",
+  "atualizado_em": "2026-12-30",
+  "nota": "Uma entrada por fonte; uma entrada por afirmacao/numero do roteiro. status: verificado | a_revisar | descartado.",
+  "fontes": [
+    {
+      "id": "F1",
+      "titulo": "Phagocytosis",
+      "autores": "StatPearls (NCBI Bookshelf NBK556043)",
+      "ano": 2023,
+      "veiculo": "NCBI Bookshelf",
+      "tipo": "artigo_primario",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556043/",
+      "doi": "",
+      "acessado_em": "2026-12-30",
+      "notas": "Fagocitose envolve partículas >0,5 µm; pseudópodes envolvem a partícula; fagossomo funde com lisossomo."
+    },
+    {
+      "id": "F2",
+      "titulo": "Innate Immunity (Molecular Biology of the Cell)",
+      "autores": "Alberts et al. (NCBI Bookshelf NBK26846)",
+      "ano": null,
+      "veiculo": "NCBI Bookshelf",
+      "tipo": "artigo_primario",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26846/",
+      "doi": "",
+      "acessado_em": "2026-12-30",
+      "notas": "Macrófagos estão entre as primeiras células a encontrar micróbios; receptores induzem polimerização de actina e o englobamento em fagossomo; fagossomo acidifica e funde com lisossomos."
+    },
+    {
+      "id": "F3",
+      "titulo": "Macrophages",
+      "autores": "Ask A Biologist (Arizona State University)",
+      "ano": 2011,
+      "veiculo": "Ask A Biologist",
+      "tipo": "institucional",
+      "url": "https://askabiologist.asu.edu/macrophage",
+      "doi": "",
+      "acessado_em": "2026-12-30",
+      "notas": "Macrófagos são os maiores glóbulos brancos, cerca de 21 micrômetros; engolfam bactérias (fagocitose) e as degradam com enzimas de lisossomos."
+    }
+  ],
+  "afirmacoes": [
+    {
+      "id": "A1",
+      "afirmacao": "Macrófagos estão entre as primeiras células a encontrar micróbios invasores nos tecidos.",
+      "valor": "",
+      "unidade": "",
+      "cena_id": "pergunta_3d",
+      "falas": [
+        "g2"
+      ],
+      "fontes": [
+        "F2"
+      ],
+      "status": "verificado",
+      "observacao": "Resposta curta da cena (patrulham e encontram primeiro)."
+    },
+    {
+      "id": "A2",
+      "afirmacao": "O macrófago tem cerca de 21 µm de diâmetro.",
+      "valor": "21",
+      "unidade": "µm",
+      "cena_id": "tamanho_3d",
+      "falas": [
+        "c1"
+      ],
+      "fontes": [
+        "F3"
+      ],
+      "status": "verificado",
+      "observacao": "Valor educacional da ASU; a faixa publicada varia (ex.: 15–21 µm em macrófagos alveolares), por isso a fala diz cerca de."
+    },
+    {
+      "id": "A3",
+      "afirmacao": "A fagocitose engole partículas maiores que 0,5 µm, como bactérias.",
+      "valor": "0.5",
+      "unidade": "µm",
+      "cena_id": "engole_3d",
+      "falas": [
+        "v1"
+      ],
+      "fontes": [
+        "F1"
+      ],
+      "status": "verificado",
+      "observacao": "Limiar >0,5 µm do StatPearls; card mostra 0,5 µm+."
+    },
+    {
+      "id": "A4",
+      "afirmacao": "Receptores na superfície induzem a formação de pseudópodes que envolvem e englobam o patógeno em um fagossomo.",
+      "valor": "",
+      "unidade": "",
+      "cena_id": "parede_3d",
+      "falas": [
+        "m1"
+      ],
+      "fontes": [
+        "F2",
+        "F1"
+      ],
+      "status": "verificado",
+      "observacao": "Polimerização de actina no ponto de contato; a membrana envolve a partícula."
+    },
+    {
+      "id": "A5",
+      "afirmacao": "O fagossomo se funde a lisossomos com enzimas digestivas, que destroem o patógeno por dentro.",
+      "valor": "",
+      "unidade": "",
+      "cena_id": "final_3d",
+      "falas": [
+        "f1"
+      ],
+      "fontes": [
+        "F2",
+        "F1"
+      ],
+      "status": "verificado",
+      "observacao": "Fagolisossomo acidificado com hidrolases/lisozima."
+    }
+  ]
+}

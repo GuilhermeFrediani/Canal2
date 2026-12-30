@@ -1,0 +1,55 @@
+W1230 11:01:39.453000 6148 env\Lib\site-packages\torch\_inductor\heuristics\template\triton.py:197] ROCm origami GEMM selection is not supported on ROCm 10.0+ (detected 10.2); origami disabled.
+C:\pinokio\api\wan2gp-amd\app\env\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+MIOpen: Warning [ParseAndLoadDb] File is unreadable: "C:\\pinokio\\api\\wan2gp-amd\\app\\env\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\gfx120020.HIP.fdb.txt"
+MIOpen: Warning [LgbmMetadata] LGBM metadata load failed (DESKTOP-9ERSM5A:C:/home/runner/_work/rockrel/rockrel/rocm-libraries/projects/miopen/src/include\miopen/conv/heuristics/ai_heuristics.hpp:123: Unable to load file: C:\pinokio\api\wan2gp-amd\app\env\Lib\site-packages\_rocm_sdk_libraries\bin\lgbm_model_meta.json); picker will abstain
+MIOpen: Warning [LgbmPcfgMetadata] lgbm_pcfg: cannot open "C:\\pinokio\\api\\wan2gp-amd\\app\\env\\Lib\\site-packages\\_rocm_sdk_libraries\\bin\\lgbm_pcfg.bin"; picker will abstain
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 6512640, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 6512640, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 15196160, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 15196160, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 23879680, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 23879680, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 16281600, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 37990400, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+MIOpen: Warning [IsEnoughWorkspace] [EvaluateInvokers] Solver <GemmFwdRest>, workspace required: 59699200, provided ptr: 0000000000000000 size: 0
+[1m[93m*********************** WanGP v20.12 - Copyright (c) 2024-2026 DeepBeepMeep ************************[0m
+[1m[95m****** Memory Management for the GPU Poor (mmgp 4.6.3) - Copyright (c) 2024-2026 DeepBeepMeep ******[0m
+[RAM] MMGP RAM Allocator: the RAM of freed CPU tensors goes back to the system
+[Quanto][INT8] Injected int8 kernels ACTIVE (backend=triton).
+[INT8] Backend: Triton (setting: auto).
+[FP8] Backend: CUDA FP8 Tensor Cores; block-scaled weights: Triton (16-bit activations) (setting: auto).
+WanGP API converted video_length='5s' to 124 frames at 24 fps for minimax_h3_fl2va_pruned

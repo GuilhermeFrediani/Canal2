@@ -1,0 +1,59 @@
+{
+  "data": "2026-12-29",
+  "episodio": "ep001_por_que_a_lua_nao_cai",
+  "descricao": "Comparacao ponta a ponta do render 3D no modo video (PNG via CDP -> stdin do ffmpeg -> clipes_3d/3d_<shot>.mp4) e da montagem, executada em pastas temporarias (o ep001 aprovado nao foi tocado).",
+  "maquina": "AMD Radeon RX 9060 XT; Chromium 161.0.8219.4 (Playwright 1260); Windows 11 (10.0.26200); ffmpeg 9.0.2",
+  "config_video": {"largura": 1280, "altura": 720, "fps": 30, "codec": "libx264", "preset": "medium", "crf": 16, "pix_fmt": "yuv420p"},
+  "modo_pipe": {
+    "swiftshader": {
+      "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "shots": {
+        "A": {"frames": 210, "segundos": 58.14, "fps_medio": 3.61, "clipe_mb": 16.11},
+        "B": {"frames": 210, "segundos": 56.78, "fps_medio": 3.70, "clipe_mb": 12.10}
+      },
+      "render_total_s": 116.97,
+      "montagem_s": 1.26,
+      "final_sha256": "243A2E9A95334E4750CACE5744CD2035E3AD3DBE2452FFC2942F89F8D80783EC",
+      "final_bytes": 34126324,
+      "final_igual_ao_aprovado": true
+    },
+    "gpu_d3d11": {
+      "webgl": "ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "shots": {
+        "A": {"frames": 210, "segundos": 10.83, "fps_medio": 19.38, "clipe_mb": 15.90},
+        "B": {"frames": 210, "segundos": 10.25, "fps_medio": 20.50, "clipe_mb": 12.23}
+      },
+      "render_total_s": 22.23,
+      "montagem_s": 1.29,
+      "final_sha256": "EF6BA067798780A0702F17436FACD6B7EB1BB499F4BEA6EBE25B1D310C438B1B",
+      "final_bytes": 34045306,
+      "final_tamanho_mb": 34.05,
+      "qc_ok": true,
+      "frames_final": 600,
+      "duracao_container_s": 20.033,
+      "determinismo": {
+        "repeticao_shot_A": {"frames": 210, "segundos": 11.0, "fps_medio": 19.1,
+                              "clipe_sha256": "774C3A736F9FFC0C2DC674D6E5A1A4BBC8D96E7E40DB1C9D5A750F226EFF7C3C"},
+        "igual_entre_execucoes": true
+      }
+    },
+    "ganho_render_3d_sw_para_gpu": 5.26,
+    "ganho_vs_piloto_169s_com_pngs_em_disco": 7.6,
+    "audio_igual_ao_aprovado": true,
+    "diferenca_final_sw_x_gpu": "Conteudo visual equivalente e QC OK nos dois, mas o final da GPU nao e bit a bit igual ao aprovado (rasterizacao GPU x SwiftShader). O modo SwiftShader em pipe continua reproduzindo o aprovado byte a byte."
+  },
+  "benchmark_quadros": "benchmark_gpu_20261229_144505.json",
+  "amostras": [
+    "amostras/bench_ep001_por_que_a_lua_nao_cai_A_swiftshader.png",
+    "amostras/bench_ep001_por_que_a_lua_nao_cai_A_gpu_d3d11.png",
+    "amostras/bench_ep001_por_que_a_lua_nao_cai_A_gpu_gl.png",
+    "amostras/bench_ep001_por_que_a_lua_nao_cai_A_gpu_vulkan.png",
+    "amostras/bench_ep001_por_que_a_lua_nao_cai_A_gpu_padrao.png"
+  ],
+  "observacoes": [
+    "fps_medio = frames / tempo de render do shot, incluindo a escrita dos PNGs no stdin do ffmpeg.",
+    "Tempos de render medidos por tempos_3d.json (nao incluem a montagem).",
+    "Piloto (passos 0/1): 169,05 s gravando 420 PNGs em disco (366 MB); com pipe + GPU: 22,23 s e nenhum PNG em disco.",
+    "Numeros de fidelidade GPU x SwiftShader ficam no benchmark de quadros (amostra no quadro 30, t=1,0 s)."
+  ]
+}

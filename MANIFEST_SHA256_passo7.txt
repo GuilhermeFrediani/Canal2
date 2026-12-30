@@ -1,0 +1,36 @@
+# MANIFEST SHA256 - Passo 7 (30/12/2026)
+# Gerado em: 2026-12-30 13:33:52
+# Raiz: <RAIZ_DO_PROJETO>
+# Escopo: teste de tema novo ep003 (biologia microscopica) no Loop de 4 Passos com a arquitetura modular.
+
+## Episodio ep003 (novo)
+7A10314277BAE896EC64E0BCD33F87ABD5E6F53412B1C813F056A1602AE3511D  episodios/ep003_globulo_branco_cacador/final.mp4  (41,9 s, QC OK, validador limpo)
+BF93DFF642BFF762E8F2FEC286364F162ADDBABB6F58751818B0A236C8766943  episodios/ep003_globulo_branco_cacador/roteiro.json
+AD4B6EA0C6D746451436DF11D6B6CA30545BDF7B3C9B3BEC267BD52AE262DF52  episodios/ep003_globulo_branco_cacador/gerar_roteiro.py  (Loop de 4 Passos + preset microscopio/materiais)
+E0572EF7889911F3019654BDEE98837E0E59D37B4F4471E260E21218C5559A10  episodios/ep003_globulo_branco_cacador/fontes.json  (3 fontes NCBI/ASU, 5 afirmacoes)
+EB8513E0A12586ABBD7D485A735CC32192173DC7CC41F42C60F4A2FC891576B6  episodios/ep003_globulo_branco_cacador/validacao_fontes.json  (OK, 0 avisos)
+427C96BF33B844F88FAAF149F83147847C0DD3F08ED70B972C3E62CB3466A5AE  episodios/ep003_globulo_branco_cacador/qc_final.json  (QC OK)
+33D2A4598EDE830D55E5A64CB6ED8506C4F031CAA302BE9AA5B391FC6889305F  episodios/ep003_globulo_branco_cacador/timeline.json
+6E63E193F8F4A620A279B6EA9838A2BA8DCDE6548580D7E2CC5091067965A28B  episodios/ep003_globulo_branco_cacador/tempos.json
+
+## ep003 - clipes H3 (novos)
+16BE60EAC6BC2A4B1D6E3ED8D55C3508682E86EBC8F8DA821D1FD4A12FD1039B  episodios/ep003_globulo_branco_cacador/clipes_h3/h3_sangue.mp4  (gancho (seed 9301))
+C75E41959547D47CBC0E8406119817A3E8D83A674FCFC29D4275EF4E18B81A0F  episodios/ep003_globulo_branco_cacador/clipes_h3/h3_engolida.mp4  (drible (seed 9302))
+3A465D4D46E4BF57DF4332D09680572F87932829F7691E3955E34F38AF4A1344  episodios/ep003_globulo_branco_cacador/clipes_h3/h3_settings.json
+12FC154C5F38E39D27E03244FC556226FBD4E85D6E974D55001E3BE0B17B6639  episodios/ep003_globulo_branco_cacador/clipes_h3/h3_settings2.json
+92C8FB11AB459F6BF8F1CCFF2C3C90735AD60419E817FB5F2619F2FA65A8CDFC  episodios/ep003_globulo_branco_cacador/clipes_h3/CANAL2_H3_SANGUE_summary.json
+AF1ED90F4CFAFC9C26663B5605F9361AF6AD502E3CDD3EDC46BAA3F4944570D7  episodios/ep003_globulo_branco_cacador/clipes_h3/CANAL2_H3_ENGOLIDA_summary.json
+
+## Documentacao e amostras
+B8241FCCF6164BB23C2A37C6582A1320B44A93E02E0851FAB7DDC5DA89E19EBE  docs/exemplos/amostras_tipos/ep003_h3_sangue.png
+35FE12031FD8D9E6843EC3EB2291D8CAEC29F968772295E2CDE033B2BBF9BB91  docs/exemplos/amostras_tipos/ep003_h3_engolida.png
+FD59F09B311993D00493708429FAF7DF7A6CB80BF0ABF8886717C8169D695B12  docs/exemplos/amostras_tipos/ep003_3d_microscopio.png
+16C5DE91DF4C3957052A3E0F4FFF2BFA16E2190F5B179FFF3859C1F83BF3A977  REGISTRO_DO_PROJETO.md  (hash pos-escrita)
+
+## Referencias intocadas
+243A2E9A95334E4750CACE5744CD2035E3AD3DBE2452FFC2942F89F8D80783EC  episodios/ep001_por_que_a_lua_nao_cai/final.mp4  (aprovado; intocado)
+1F8CB68DA309FDB86FDF431DC8F00485954484E1D1D1CEC8F53B490D0026D05D  episodios/ep002/final.mp4  (intocado)
+3FEA3EA8B803C61ABB0FC8D189595A32E0CC3A962A87D73C011E4DFF99BCD08D  pipeline/gen_test.py  (copia fiel; nao editar)
+
+## Ambiente
+0919CF4875E04360AC129B00E232EB16B0C9D07F151F425541FF93975522E806  C:\pinokio\api\wan2gp-amd\app\wgp_config.json  (somente leitura; nao alterado)

@@ -1,0 +1,13 @@
+{
+  "tag": "CANAL2_H3_GANCHO",
+  "pid": 12024,
+  "success": true,
+  "generated_files": [
+    "C:\\pinokio\\api\\wan2gp-amd\\app\\outputs\\2026-12-30-10h57m31s_seed8101_integrated_multimodal_description Stylized 3D ani.mp4"
+  ],
+  "errors": [],
+  "cancelled": false,
+  "elapsed_total_s": 228.8,
+  "elapsed_submit_to_done_s": 207.3,
+  "finished_at": "2026-12-30T10:57:34"
+}

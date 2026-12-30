@@ -1,0 +1,28 @@
+{
+  "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep003_globulo_branco_cacador\\fontes.json",
+  "ok": true,
+  "fontes": 3,
+  "afirmacoes": 5,
+  "erros": [],
+  "avisos": [],
+  "checagem_urls": [
+    {
+      "fonte": "F1",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556043/",
+      "http": 200,
+      "ok": true
+    },
+    {
+      "fonte": "F2",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK26846/",
+      "http": 200,
+      "ok": true
+    },
+    {
+      "fonte": "F3",
+      "url": "https://askabiologist.asu.edu/macrophage",
+      "http": 200,
+      "ok": true
+    }
+  ]
+}

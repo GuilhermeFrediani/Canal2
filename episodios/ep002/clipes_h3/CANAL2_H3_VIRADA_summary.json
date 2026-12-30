@@ -1,0 +1,13 @@
+{
+  "tag": "CANAL2_H3_VIRADA",
+  "pid": 10672,
+  "success": true,
+  "generated_files": [
+    "C:\\pinokio\\api\\wan2gp-amd\\app\\outputs\\2026-12-30-11h01m18s_seed8102_integrated_multimodal_description Stylized 3D ani.mp4"
+  ],
+  "errors": [],
+  "cancelled": false,
+  "elapsed_total_s": 212.5,
+  "elapsed_submit_to_done_s": 203.2,
+  "finished_at": "2026-12-30T11:01:20"
+}

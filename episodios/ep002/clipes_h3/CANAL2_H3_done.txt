@@ -1,0 +1,13 @@
+{
+  "tag": "CANAL2_H3",
+  "pid": 14760,
+  "success": false,
+  "generated_files": [],
+  "errors": [
+    "[WinError 1455] O arquivo de paginação é muito pequeno para que esta operação seja concluída"
+  ],
+  "cancelled": false,
+  "elapsed_total_s": 9.9,
+  "elapsed_submit_to_done_s": 0.7,
+  "finished_at": "2026-12-29T16:48:26"
+}

@@ -1,0 +1,56 @@
+{
+  "C": {
+    "frames": 549,
+    "segundos": 35.2,
+    "fps_medio": 15.59,
+    "inicio": 6.0,
+    "duracao_s": 18.3,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\clipes_3d\\3d_C.mp4"
+  },
+  "D": {
+    "frames": 1944,
+    "segundos": 84.73,
+    "fps_medio": 22.94,
+    "inicio": 24.3,
+    "duracao_s": 64.8,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\clipes_3d\\3d_D.mp4"
+  },
+  "E": {
+    "frames": 3494,
+    "segundos": 122.0,
+    "fps_medio": 28.64,
+    "inicio": 89.1,
+    "duracao_s": 116.46666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\clipes_3d\\3d_E.mp4"
+  },
+  "F": {
+    "frames": 1594,
+    "segundos": 54.56,
+    "fps_medio": 29.22,
+    "inicio": 205.566667,
+    "duracao_s": 53.13333333333333,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\clipes_3d\\3d_F.mp4"
+  },
+  "G": {
+    "frames": 1020,
+    "segundos": 36.62,
+    "fps_medio": 27.86,
+    "inicio": 264.7,
+    "duracao_s": 34.0,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\clipes_3d\\3d_G.mp4"
+  },
+  "H": {
+    "frames": 1172,
+    "segundos": 38.93,
+    "fps_medio": 30.11,
+    "inicio": 304.7,
+    "duracao_s": 39.06666666666667,
+    "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\clipes_3d\\3d_H.mp4"
+  },
+  "total_segundos": 374.55,
+  "modo": "video_pipe",
+  "backend": "gpu",
+  "angle": "d3d11",
+  "webgl": "ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "captura": "cdp_png_rapido"
+}

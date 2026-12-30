@@ -1,0 +1,56 @@
+{
+  "audio": {
+    "tts_s": 0.13,
+    "musica_s": 0.19,
+    "total_s": 0.32
+  },
+  "cena_3d": {
+    "frames_C": 120,
+    "segundos_C": 6.39,
+    "frames_D": 200,
+    "segundos_D": 9.85,
+    "frames_E": 173,
+    "segundos_E": 7.98,
+    "frames_F": 153,
+    "segundos_F": 7.46,
+    "frames_G": 134,
+    "segundos_G": 6.06,
+    "frames_H": 160,
+    "segundos_H": 6.32,
+    "total_segundos": 45.63
+  },
+  "h3": {
+    "wallclock_s": 218.5,
+    "efetivo_submit_ate_mp4_s": 201.9,
+    "total_processo_s": 209.6,
+    "inicio": "13:03:22",
+    "fim": "13:07:00",
+    "vram_reservada_max_mb": 3374.0,
+    "frames_gerados": 158,
+    "duracao_gerada_s": 6.683
+  },
+  "montagem": {
+    "seg_h3_0": 0.67,
+    "fonte_C": "clipes_3d",
+    "seg_h3_2": 0.76,
+    "fonte_D": "clipes_3d",
+    "fonte_E": "clipes_3d",
+    "fonte_F": "clipes_3d",
+    "fonte_G": "clipes_3d",
+    "fonte_H": "clipes_3d",
+    "concat_audio_mux": 0.64,
+    "duracao_final_s": 40.333,
+    "tamanho_final_mb": 55.4,
+    "etapas_soma_s": 2.07
+  },
+  "parede": {
+    "audio_inicio_aprox": "13:07:26",
+    "h3_inicio": "13:03:22",
+    "h3_fim": "13:07:00",
+    "final_mp4_gravado": "13:10:05",
+    "audio_ate_final_s": 159.3,
+    "h3_inicio_ate_final_s": 407.8,
+    "soma_etapas_em_serie_s": 266.5,
+    "soma_etapas_em_serie_min": 4.4
+  }
+}

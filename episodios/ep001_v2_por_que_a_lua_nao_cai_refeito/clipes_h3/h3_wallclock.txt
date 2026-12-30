@@ -1,0 +1,5 @@
+exit=0
+wallclock_s=218.5
+inicio=13:03:22
+fim=13:07:00
+tag=CANAL2_H3_DRIBLE

@@ -1,0 +1,468 @@
+{
+  "titulo": "Por que a Lua não cai?",
+  "canal": "Canal 2",
+  "tema": "astronomia",
+  "formato": "piloto no Loop de 4 Passos (Passo 6): o que está em jogo -> grande pergunta -> drible -> novo gancho",
+  "timeline": {
+    "modo": "narracao",
+    "pre_roll_s": 0.25,
+    "pos_roll_s": 0.7,
+    "pausa_entre_falas_s": 0.3,
+    "duracao_min_3d_s": 4.0,
+    "offset_h3_s": 0.15
+  },
+  "duracao_final_s": 40.333333,
+  "fps_final": 30,
+  "resolucao_final": [
+    1280,
+    720
+  ],
+  "blocos": [
+    {
+      "nome": "ciclo1",
+      "alvo": "0:00–0:18",
+      "cenas": [
+        "gancho_h3",
+        "gancho_3d",
+        "drible_h3",
+        "velocidade_3d"
+      ],
+      "regra": "loop 4 passos completo; H3 no que está em jogo e no drible"
+    },
+    {
+      "nome": "ciclo2",
+      "alvo": "0:18–0:42",
+      "cenas": [
+        "curva_3d",
+        "queda_3d",
+        "final_3d",
+        "aberto_3d"
+      ],
+      "regra": "segundo ciclo até a pergunta aos comentários"
+    }
+  ],
+  "cenas": [
+    {
+      "id": "gancho_h3",
+      "tipo": "h3",
+      "bloco": "ciclo1",
+      "passo_storytelling": "o_que_esta_em_jogo",
+      "tempo_max_cena_segundos": 4,
+      "arquivo": "../ep001_por_que_a_lua_nao_cai/clipes_h3/h3_lua_orbita.mp4",
+      "duracao_s": 4.0,
+      "titulo": "Meteoros caindo sobre o oceano, Lua ao fundo (clipe do piloto)",
+      "expectativa_A": "A Lua está quieta no céu, longe de qualquer perigo.",
+      "subversao_B": "Ela está caindo em direção à Terra agora — e sempre esteve.",
+      "inicio_s": 0.0,
+      "fim_s": 4.0,
+      "frames": 120
+    },
+    {
+      "id": "gancho_3d",
+      "tipo": "3d",
+      "shot": "C",
+      "bloco": "ciclo1",
+      "passo_storytelling": "grande_pergunta",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "Por que ela não bate na Terra?",
+      "textos": {
+        "tarja": "CANAL 2 · A LUA",
+        "rodape": "a pergunta que o vídeo responde"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "aberto",
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "orbita": {
+            "R": 3.1,
+            "centro": [
+              0.9,
+              -0.4,
+              0
+            ],
+            "theta_inicio": 2.6,
+            "theta_vel": -0.35
+          }
+        },
+        "anotacoes": [
+          {
+            "classe": "vel",
+            "texto": "voa para o lado",
+            "direcao": "velocidade",
+            "extra": 0.4,
+            "dy": -26,
+            "t_in": 0.5,
+            "t_out": 4.0
+          }
+        ]
+      },
+      "inicio_s": 4.0,
+      "fim_s": 8.0,
+      "duracao_s": 4.0,
+      "frames": 120,
+      "fps": 30
+    },
+    {
+      "id": "drible_h3",
+      "tipo": "h3",
+      "bloco": "ciclo1",
+      "passo_storytelling": "drible",
+      "tempo_max_cena_segundos": 5,
+      "arquivo": "clipes_h3/h3_drible.mp4",
+      "duracao_s": 5.0,
+      "titulo": "Lua riscando de lado ao redor da Terra, com trilha luminosa (H3 novo)",
+      "expectativa_A": "A gravidade puxa a Lua para a Terra — então ela deveria cair nela.",
+      "subversao_B": "Ela também voa para o lado, tão rápido que a gravidade só curva esse voo: a Lua está sempre caindo, mas nunca chega.",
+      "inicio_s": 8.0,
+      "fim_s": 13.0,
+      "frames": 150
+    },
+    {
+      "id": "velocidade_3d",
+      "tipo": "3d",
+      "shot": "D",
+      "bloco": "ciclo1",
+      "passo_storytelling": "novo_gancho",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "3.679 km/h para o lado",
+      "textos": {
+        "tarja": "CANAL 2 · A LUA",
+        "rodape": "velocidade orbital média · NASA NSSDC"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "close",
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "orbita": {
+            "R": 3.3,
+            "centro": [
+              -0.8,
+              -0.2,
+              0
+            ],
+            "theta_inicio": -0.9,
+            "theta_vel": 0.45
+          },
+          "camera": {
+            "pos_ini": [
+              0.4,
+              0.6,
+              7.4
+            ],
+            "pos_fim": [
+              0.7,
+              0.45,
+              7.0
+            ],
+            "look_ini": [
+              -0.3,
+              -0.15,
+              0
+            ],
+            "look_fim": [
+              -0.2,
+              -0.15,
+              0
+            ]
+          },
+          "setas": {
+            "gravidade": {
+              "visivel": false
+            }
+          }
+        }
+      },
+      "numeros_animados": [
+        {
+          "rotulo": "VELOCIDADE ORBITAL",
+          "valor": 3679,
+          "sufixo": " km/h",
+          "casas": 0,
+          "t_inicio": 0.9,
+          "t_fim": 3.2
+        }
+      ],
+      "inicio_s": 13.0,
+      "fim_s": 19.666667,
+      "duracao_s": 6.666666666666667,
+      "frames": 200,
+      "fps": 30
+    },
+    {
+      "id": "curva_3d",
+      "tipo": "3d",
+      "shot": "E",
+      "bloco": "ciclo2",
+      "passo_storytelling": "o_que_esta_em_jogo",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "A cada segundo, ela cai",
+      "textos": {
+        "tarja": "CANAL 2 · A LUA",
+        "rodape": "queda no 1º segundo (derivado) · NASA NSSDC"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "primeira_pessoa",
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "orbita": {
+            "R": 3.0,
+            "centro": [
+              0.0,
+              0.0,
+              0
+            ],
+            "theta_inicio": 1.2,
+            "theta_vel": 0.45
+          }
+        },
+        "anotacoes": [
+          {
+            "classe": "grav",
+            "texto": "puxão da Terra",
+            "direcao": "gravidade",
+            "extra": 0.6,
+            "dy": -24,
+            "t_in": 0.7,
+            "t_out": 4.4
+          }
+        ]
+      },
+      "numeros_animados": [
+        {
+          "rotulo": "QUEDA NO 1º SEGUNDO",
+          "valor": 1.4,
+          "sufixo": " mm",
+          "casas": 1,
+          "t_inicio": 2.4,
+          "t_fim": 4.4
+        }
+      ],
+      "inicio_s": 19.666667,
+      "fim_s": 25.433333,
+      "duracao_s": 5.766666666666667,
+      "frames": 173,
+      "fps": 30
+    },
+    {
+      "id": "queda_3d",
+      "tipo": "3d",
+      "shot": "F",
+      "bloco": "ciclo2",
+      "passo_storytelling": "grande_pergunta",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "Um mês depois, a volta fecha",
+      "textos": {
+        "tarja": "CANAL 2 · A LUA",
+        "rodape": "período orbital · NASA NSSDC"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "rasante",
+        "overlay": {
+          "modo": "limpo"
+        },
+        "universo": {
+          "orbita": {
+            "R": 3.4,
+            "centro": [
+              0.6,
+              -0.5,
+              0
+            ],
+            "theta_inicio": 2.2,
+            "theta_vel": -0.3
+          }
+        }
+      },
+      "numeros_animados": [
+        {
+          "rotulo": "VOLTA COMPLETA",
+          "valor": 27.3,
+          "sufixo": " dias",
+          "casas": 1,
+          "t_inicio": 2.6,
+          "t_fim": 4.8
+        }
+      ],
+      "inicio_s": 25.433333,
+      "fim_s": 30.533333,
+      "duracao_s": 5.1,
+      "frames": 153,
+      "fps": 30
+    },
+    {
+      "id": "final_3d",
+      "tipo": "3d",
+      "shot": "G",
+      "bloco": "ciclo2",
+      "passo_storytelling": "drible",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "Caindo, ela sempre erra",
+      "textos": {
+        "tarja": "CANAL 2 · A LUA",
+        "rodape": "fontes e contas na descrição",
+        "final": "caindo, ela sempre erra o alvo.",
+        "final_html": "caindo, ela sempre <span class=\"amarelo\">erra o alvo.</span>",
+        "banner_t_inicio": 2.8
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "aberto",
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 2.8
+        },
+        "universo": {
+          "orbita": {
+            "R": 3.2,
+            "centro": [
+              -0.6,
+              -0.3,
+              0
+            ],
+            "theta_inicio": 0.4,
+            "theta_vel": -0.4
+          }
+        }
+      },
+      "expectativa_A": "Se a Lua está caindo na Terra o tempo todo, ela deveria bater nela.",
+      "subversao_B": "A queda vira curva: caindo sem parar, ela erra o alvo para sempre.",
+      "inicio_s": 30.533333,
+      "fim_s": 35.0,
+      "duracao_s": 4.466666666666667,
+      "frames": 134,
+      "fps": 30
+    },
+    {
+      "id": "aberto_3d",
+      "tipo": "3d",
+      "shot": "H",
+      "bloco": "ciclo2",
+      "passo_storytelling": "novo_gancho",
+      "tempo_max_cena_segundos": 6,
+      "titulo": "E se ela parasse?",
+      "textos": {
+        "tarja": "CANAL 2 · A LUA",
+        "rodape": "fontes e contas na descrição"
+      },
+      "motor": {
+        "tipo": "orbita",
+        "angulo": "close",
+        "overlay": {
+          "modo": "legenda",
+          "legenda_janela": [
+            0.4,
+            null,
+            0.35
+          ]
+        },
+        "universo": {
+          "orbita": {
+            "R": 3.0,
+            "centro": [
+              0.5,
+              -0.3,
+              0
+            ],
+            "theta_inicio": 1.8,
+            "theta_vel": -0.5
+          }
+        }
+      },
+      "chamada": "E se ela parasse? Comenta aí.",
+      "inicio_s": 35.0,
+      "fim_s": 40.333333,
+      "duracao_s": 5.333333333333333,
+      "frames": 160,
+      "fps": 30
+    }
+  ],
+  "narracao": [
+    {
+      "id": "g1",
+      "cena_id": "gancho_h3",
+      "texto": "A Lua está caindo na Terra. Agora, neste segundo.",
+      "arquivo": "audio/g1.mp3",
+      "duracao_s": 3.816,
+      "offset_na_cena_s": 0.15,
+      "inicio_s": 0.15
+    },
+    {
+      "id": "g2",
+      "cena_id": "gancho_3d",
+      "texto": "Mas ela nunca chega nela. Por quê?",
+      "arquivo": "audio/g2.mp3",
+      "duracao_s": 2.856,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 4.25
+    },
+    {
+      "id": "d1",
+      "cena_id": "drible_h3",
+      "texto": "Porque ela também voa para o lado — e a gravidade só curva esse voo.",
+      "arquivo": "audio/d1.mp3",
+      "duracao_s": 4.272,
+      "offset_na_cena_s": 0.15,
+      "inicio_s": 8.15
+    },
+    {
+      "id": "c1",
+      "cena_id": "velocidade_3d",
+      "texto": "São 3.679 quilômetros por hora para o lado. Mas e a queda dela?",
+      "arquivo": "audio/c1.mp3",
+      "duracao_s": 5.712,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 13.25
+    },
+    {
+      "id": "m1",
+      "cena_id": "curva_3d",
+      "texto": "A cada segundo, a Terra puxa — e ela cai 1,4 milímetros.",
+      "arquivo": "audio/m1.mp3",
+      "duracao_s": 4.8,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 19.917
+    },
+    {
+      "id": "v1",
+      "cena_id": "queda_3d",
+      "texto": "É essa queda minúscula que, no fim do mês, fecha a volta inteira.",
+      "arquivo": "audio/v1.mp3",
+      "duracao_s": 4.128,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 25.683
+    },
+    {
+      "id": "f1",
+      "cena_id": "final_3d",
+      "texto": "Ela não cai na Terra porque, caindo, sempre erra o alvo.",
+      "arquivo": "audio/f1.mp3",
+      "duracao_s": 3.504,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 30.783
+    },
+    {
+      "id": "f2",
+      "cena_id": "aberto_3d",
+      "texto": "E se ela parasse de se mover para o lado? Conta aí nos comentários.",
+      "arquivo": "audio/f2.mp3",
+      "duracao_s": 4.368,
+      "offset_na_cena_s": 0.25,
+      "inicio_s": 35.25
+    }
+  ],
+  "musica": {
+    "arquivo": "audio/musica.wav",
+    "volume": 0.16,
+    "duracao_s": 40.333333
+  }
+}

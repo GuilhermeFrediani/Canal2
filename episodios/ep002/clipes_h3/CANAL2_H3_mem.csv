@@ -1,0 +1,2 @@
+timestamp,phase,mem_allocated_mb,mem_reserved_mb,driver_free_mb,driver_total_mb,commit_margin_mb,process_rss_mb,ram_available_mb
+2026-12-29T16:48:25,submit,0.0,82.0,15861.5,16304.0,17446,1655.1,4272.4

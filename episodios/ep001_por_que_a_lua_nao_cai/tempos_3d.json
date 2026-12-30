@@ -1,0 +1,15 @@
+{
+  "A": {
+    "frames": 210,
+    "segundos": 87.73,
+    "inicio": 0.0,
+    "duracao_s": 7.0
+  },
+  "B": {
+    "frames": 210,
+    "segundos": 77.63,
+    "inicio": 13.041666666666668,
+    "duracao_s": 7.0
+  },
+  "total_segundos": 169.05
+}

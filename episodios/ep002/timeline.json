@@ -1,0 +1,241 @@
+{
+  "modo": "narracao",
+  "parametros": {
+    "pre_roll_s": 0.25,
+    "pos_roll_s": 0.8,
+    "pausa_entre_falas_s": 0.35,
+    "duracao_min_3d_s": 4.0
+  },
+  "duracao_total_s": 342.933,
+  "total_frames_final": 10288,
+  "cenas": [
+    {
+      "id": "gancho_h3",
+      "tipo": "h3",
+      "inicio_s": 0.0,
+      "fim_s": 6.0,
+      "duracao_s": 6.0,
+      "frames_3d": null,
+      "falas": [
+        "g1"
+      ]
+    },
+    {
+      "id": "gancho_3d",
+      "tipo": "3d",
+      "inicio_s": 6.0,
+      "fim_s": 24.3,
+      "duracao_s": 18.3,
+      "frames_3d": 549,
+      "falas": [
+        "g2"
+      ]
+    },
+    {
+      "id": "contexto_3d",
+      "tipo": "3d",
+      "inicio_s": 24.3,
+      "fim_s": 89.1,
+      "duracao_s": 64.8,
+      "frames_3d": 1944,
+      "falas": [
+        "c1",
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "id": "mecanismo_1",
+      "tipo": "3d",
+      "inicio_s": 89.1,
+      "fim_s": 205.566667,
+      "duracao_s": 116.46666666666667,
+      "frames_3d": 3494,
+      "falas": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ]
+    },
+    {
+      "id": "mecanismo_2",
+      "tipo": "3d",
+      "inicio_s": 205.566667,
+      "fim_s": 258.7,
+      "duracao_s": 53.13333333333333,
+      "frames_3d": 1594,
+      "falas": [
+        "m5",
+        "m6"
+      ]
+    },
+    {
+      "id": "virada_h3",
+      "tipo": "h3",
+      "inicio_s": 258.7,
+      "fim_s": 264.7,
+      "duracao_s": 6.0,
+      "frames_3d": null,
+      "falas": [
+        "v1"
+      ]
+    },
+    {
+      "id": "virada_3d",
+      "tipo": "3d",
+      "inicio_s": 264.7,
+      "fim_s": 298.7,
+      "duracao_s": 34.0,
+      "frames_3d": 1020,
+      "falas": [
+        "v2",
+        "v3"
+      ]
+    },
+    {
+      "id": "virada_h3b",
+      "tipo": "h3",
+      "inicio_s": 298.7,
+      "fim_s": 303.866667,
+      "duracao_s": 5.166667,
+      "frames_3d": null,
+      "falas": [
+        "v4"
+      ]
+    },
+    {
+      "id": "conclusao_3d",
+      "tipo": "3d",
+      "inicio_s": 303.866667,
+      "fim_s": 342.933334,
+      "duracao_s": 39.06666666666667,
+      "frames_3d": 1172,
+      "falas": [
+        "f1",
+        "f2"
+      ]
+    }
+  ],
+  "falas": [
+    {
+      "id": "g1",
+      "cena_id": "gancho_h3",
+      "inicio_s": 0.15,
+      "fim_s": 5.67,
+      "duracao_s": 5.52
+    },
+    {
+      "id": "g2",
+      "cena_id": "gancho_3d",
+      "inicio_s": 6.25,
+      "fim_s": 23.482,
+      "duracao_s": 17.232
+    },
+    {
+      "id": "c1",
+      "cena_id": "contexto_3d",
+      "inicio_s": 24.55,
+      "fim_s": 51.598,
+      "duracao_s": 27.048
+    },
+    {
+      "id": "c2",
+      "cena_id": "contexto_3d",
+      "inicio_s": 51.948,
+      "fim_s": 67.092,
+      "duracao_s": 15.144
+    },
+    {
+      "id": "c3",
+      "cena_id": "contexto_3d",
+      "inicio_s": 67.442,
+      "fim_s": 88.274,
+      "duracao_s": 20.832
+    },
+    {
+      "id": "m1",
+      "cena_id": "mecanismo_1",
+      "inicio_s": 89.35,
+      "fim_s": 121.678,
+      "duracao_s": 32.328
+    },
+    {
+      "id": "m2",
+      "cena_id": "mecanismo_1",
+      "inicio_s": 122.028,
+      "fim_s": 158.004,
+      "duracao_s": 35.976
+    },
+    {
+      "id": "m3",
+      "cena_id": "mecanismo_1",
+      "inicio_s": 158.354,
+      "fim_s": 182.474,
+      "duracao_s": 24.12
+    },
+    {
+      "id": "m4",
+      "cena_id": "mecanismo_1",
+      "inicio_s": 182.824,
+      "fim_s": 204.76,
+      "duracao_s": 21.936
+    },
+    {
+      "id": "m5",
+      "cena_id": "mecanismo_2",
+      "inicio_s": 205.817,
+      "fim_s": 238.697,
+      "duracao_s": 32.88
+    },
+    {
+      "id": "m6",
+      "cena_id": "mecanismo_2",
+      "inicio_s": 239.047,
+      "fim_s": 257.887,
+      "duracao_s": 18.84
+    },
+    {
+      "id": "v1",
+      "cena_id": "virada_h3",
+      "inicio_s": 258.85,
+      "fim_s": 263.05,
+      "duracao_s": 4.2
+    },
+    {
+      "id": "v2",
+      "cena_id": "virada_3d",
+      "inicio_s": 264.95,
+      "fim_s": 276.518,
+      "duracao_s": 11.568
+    },
+    {
+      "id": "v3",
+      "cena_id": "virada_3d",
+      "inicio_s": 276.868,
+      "fim_s": 297.868,
+      "duracao_s": 21.0
+    },
+    {
+      "id": "v4",
+      "cena_id": "virada_h3b",
+      "inicio_s": 298.85,
+      "fim_s": 302.978,
+      "duracao_s": 4.128
+    },
+    {
+      "id": "f1",
+      "cena_id": "conclusao_3d",
+      "inicio_s": 304.117,
+      "fim_s": 329.317,
+      "duracao_s": 25.2
+    },
+    {
+      "id": "f2",
+      "cena_id": "conclusao_3d",
+      "inicio_s": 329.667,
+      "fim_s": 342.123,
+      "duracao_s": 12.456
+    }
+  ]
+}

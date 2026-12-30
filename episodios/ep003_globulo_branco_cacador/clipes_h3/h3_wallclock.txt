@@ -1,0 +1,5 @@
+exit=0
+wallclock_s=224.0
+inicio=13:27:04
+fim=13:30:48
+tag=CANAL2_H3_ENGOLIDA

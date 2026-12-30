@@ -1,0 +1,698 @@
+{
+  "_nota": "MODELO (não é um episódio). Copie para episodios/<nome>/roteiro.json e troque os textos entre <...>. No modo timeline 'narracao', NÃO preencha inicio_s, fim_s, duracao_s nem frames das cenas 3D: o pipeline/gerar_audio.py mede os MP3 e calcula tudo (grava timeline.json). Cenas H3 precisam de duracao_s (ou deixe null para o timeline medir o clipe). Passo 4 (anti-loop): declare motor.tipo em toda cena 3D e varie o cenário (orbita/superficie/descida) conforme o momento narrado; no máximo 2 cards por cena, nunca sobrepostos. Depois de mudar textos/tempos dos cards, rode de novo gerar_audio.py, py pipeline/revisar_roteiro.py e confira com render_frames.py --teste. Passo 6: toda cena traz passo_storytelling do Loop de 4 Passos (o_que_esta_em_jogo -> grande_pergunta -> drible -> novo_gancho, em ciclos), expectativa_A/subversao_B nas cenas de drible e tempo_max_cena_segundos; cenas H3 só nos passos o_que_esta_em_jogo/drible. Campos novos do motor: preset_luz, material, deslocamento, movimento_camera (ver docs/TECNICAS_3D.md).",
+  "titulo": "<título do episódio>",
+  "canal": "Canal 2",
+  "tema": "<astronomia | biologia | física | saúde | clima | ...>",
+  "formato": "vídeo didático de 7 a 10 min (gancho + contexto + mecanismo 3D + virada + conclusão)",
+  "timeline": {
+    "modo": "narracao",
+    "pre_roll_s": 0.25,
+    "pos_roll_s": 0.8,
+    "pausa_entre_falas_s": 0.35,
+    "duracao_min_3d_s": 4.0,
+    "offset_h3_s": 0.15,
+    "tolerancia_s": 0.02
+  },
+  "duracao_final_s": 0,
+  "fps_final": 30,
+  "resolucao_final": [
+    1280,
+    720
+  ],
+  "blocos": [
+    {
+      "nome": "gancho",
+      "alvo": "0:00–0:30",
+      "cenas": [
+        "gancho_h3",
+        "gancho_3d"
+      ],
+      "regra": "melhor cena H3 de impacto nos primeiros 5 s; sem introdução longa"
+    },
+    {
+      "nome": "contexto",
+      "alvo": "0:30–2:00",
+      "cenas": [
+        "contexto_3d"
+      ],
+      "regra": "por que isso importa; pergunta central; 1 número verificável"
+    },
+    {
+      "nome": "mecanismo",
+      "alvo": "2:00–6:00",
+      "cenas": [
+        "mecanismo_1",
+        "mecanismo_2"
+      ],
+      "regra": "explicação passo a passo em 3D; cada número novo com fonte em fontes.json"
+    },
+    {
+      "nome": "virada",
+      "alvo": "6:00–8:00",
+      "cenas": [
+        "virada_h3",
+        "virada_3d"
+      ],
+      "regra": "1–2 clipes H3 no ponto de surpresa + a explicação da virada"
+    },
+    {
+      "nome": "conclusao",
+      "alvo": "8:00–10:00",
+      "cenas": [
+        "conclusao_3d"
+      ],
+      "regra": "resumo em 3 frases + pergunta para os comentários; sem cartela final longa"
+    }
+  ],
+  "cenas": [
+    {
+      "id": "gancho_h3",
+      "tipo": "h3",
+      "bloco": "gancho",
+      "arquivo": "clipes_h3/h3_gancho.mp4",
+      "duracao_s": 6.0,
+      "titulo": "<descrição curta do clipe de abertura>",
+      "obs": "melhor clipe H3 do episódio; o áudio nativo do H3 é descartado",
+      "passo_storytelling": "o_que_esta_em_jogo",
+      "tempo_max_cena_segundos": 6
+    },
+    {
+      "id": "gancho_3d",
+      "tipo": "3d",
+      "shot": "C",
+      "bloco": "gancho",
+      "titulo": "<pergunta que o vídeo responde>",
+      "titulo_html": "<pergunta que o vídeo <span class=\"destaque\">responde?</span>",
+      "chamada": "<frase curta de apoio>",
+      "textos": {
+        "tarja": "CANAL 2 · <SÉRIE OU TEMA>",
+        "rodape": "<dado principal> · <fonte curta>",
+        "final": "<frase de impacto>",
+        "final_html": "<frase de <span class=\"amarelo\">impacto.</span>",
+        "banner_t_inicio": 3.4
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "terra",
+            "escala": 1.3,
+            "rot_base": 0.3,
+            "rot_vel": 0.16,
+            "inclinacao": 0.15
+          },
+          "satelite": {
+            "textura": "lua",
+            "escala": 0.45,
+            "rot_base": -0.4,
+            "rot_vel": 0.2
+          },
+          "orbita": {
+            "e2": [
+              0.0,
+              0.2,
+              0.4
+            ],
+            "R": 3.0,
+            "centro": [
+              1.2,
+              -0.4,
+              0
+            ],
+            "theta_inicio": 2.8,
+            "theta_vel": -0.25,
+            "cor": 6264575,
+            "opacidade": 0.45
+          },
+          "camera": {
+            "pos_ini": [
+              -0.5,
+              0.6,
+              9.7
+            ],
+            "pos_fim": [
+              0.05,
+              0.25,
+              9.0
+            ],
+            "look_ini": [
+              -0.1,
+              -0.2,
+              0
+            ],
+            "look_fim": [
+              0.05,
+              -0.25,
+              0
+            ]
+          },
+          "setas": {
+            "velocidade": {
+              "visivel": true,
+              "comp": 1.5,
+              "esp": 1.15,
+              "cor": [
+                0.18,
+                1.55,
+                2.9
+              ]
+            },
+            "gravidade": {
+              "visivel": true,
+              "comp": 1.0,
+              "esp": 1.05,
+              "cor": [
+                3.0,
+                1.05,
+                0.12
+              ]
+            },
+            "pulso_amp": 0.14,
+            "pulso_freq": 5.2
+          },
+          "rastro": {
+            "n": 42,
+            "dt": 0.07,
+            "cor": [
+              0.25,
+              1.35,
+              2.6
+            ],
+            "opacidade": 0.95
+          }
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 3.4
+        },
+        "anotacoes": [
+          {
+            "classe": "vel",
+            "texto": "movimento para o lado",
+            "direcao": "velocidade",
+            "extra": 0.45,
+            "dy": -26,
+            "t_in": 0.35,
+            "fade_in": 0.4,
+            "t_out": 5.5,
+            "fade_out": 0.35
+          },
+          {
+            "classe": "grav",
+            "texto": "puxão para a Terra",
+            "direcao": "gravidade",
+            "extra": 0.55,
+            "dy": -24,
+            "t_in": 0.75,
+            "fade_in": 0.4,
+            "t_out": 5.5,
+            "fade_out": 0.35
+          }
+        ],
+        "tipo": "orbita"
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "<rótulo do 1º card>",
+          "valor": 384400,
+          "sufixo": " km",
+          "casas": 0,
+          "t_inicio": 0.6,
+          "t_fim": 1.8
+        }
+      ],
+      "passo_storytelling": "grande_pergunta",
+      "tempo_max_cena_segundos": 6
+    },
+    {
+      "id": "contexto_3d",
+      "tipo": "3d",
+      "shot": "D",
+      "bloco": "contexto",
+      "titulo": "<o problema em uma frase>",
+      "chamada": "<por que isso importa>",
+      "textos": {
+        "tarja": "CANAL 2 · <SÉRIE OU TEMA>",
+        "rodape": "<fonte curta> · <ano>"
+      },
+      "motor": {
+        "tipo": "superficie",
+        "superficie": {
+          "ceu": {
+            "pos": [
+              3.6,
+              2.1,
+              -6
+            ],
+            "escala": 0.55
+          },
+          "astronautas": [
+            {
+              "pos": [
+                -1.5,
+                -1.62,
+                0
+              ],
+              "escala": 1.05,
+              "aceno": true
+            },
+            {
+              "pos": [
+                0.2,
+                -1.62,
+                -0.6
+              ],
+              "escala": 0.92,
+              "aceno": false
+            }
+          ],
+          "bandeira": {
+            "pos": [
+              1.8,
+              -1.62,
+              -0.3
+            ]
+          },
+          "modulo": {
+            "pos": [
+              -3.2,
+              -1.05,
+              -1.7
+            ],
+            "escala": 0.85,
+            "rot_y": 0.5
+          }
+        },
+        "overlay": {
+          "modo": "legenda",
+          "legenda_janela": [
+            0.4,
+            null,
+            0.35
+          ]
+        }
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "<dado de contexto>",
+          "valor": 1000,
+          "sufixo": " km",
+          "casas": 0,
+          "t_inicio": 0.5,
+          "t_fim": 1.6
+        }
+      ],
+      "passo_storytelling": "drible",
+      "tempo_max_cena_segundos": 6,
+      "expectativa_A": "<o que o senso comum esperaria aqui>",
+      "subversao_B": "<o fato científico que quebra a expectativa>"
+    },
+    {
+      "id": "mecanismo_1",
+      "tipo": "3d",
+      "shot": "E",
+      "bloco": "mecanismo",
+      "titulo": "<passo 1 do mecanismo>",
+      "titulo_html": "<passo 1 do <span class=\"destaque\">mecanismo</span>",
+      "textos": {
+        "tarja": "CANAL 2 · <SÉRIE OU TEMA>",
+        "rodape": "<dado> · <fonte curta>"
+      },
+      "motor": {
+        "universo": {
+          "corpo_central": {
+            "textura": "terra",
+            "escala": 1.45,
+            "rot_vel": 0.1,
+            "inclinacao": 0.2
+          },
+          "satelite": {
+            "escala": 0.4
+          },
+          "orbita": {
+            "e2": [
+              0.0,
+              0.12,
+              0.3
+            ],
+            "R": 3.5,
+            "centro": [
+              0.2,
+              -0.5,
+              0
+            ],
+            "theta_inicio": 0.2,
+            "theta_vel": 0.35,
+            "cor": 6264575,
+            "opacidade": 0.4
+          },
+          "camera": {
+            "pos_ini": [
+              0.0,
+              0.4,
+              10.4
+            ],
+            "pos_fim": [
+              0.2,
+              0.2,
+              9.6
+            ],
+            "look_ini": [
+              0.0,
+              -0.2,
+              0
+            ],
+            "look_fim": [
+              0.1,
+              -0.2,
+              0
+            ]
+          }
+        },
+        "overlay": {
+          "modo": "limpo"
+        },
+        "anotacoes": [
+          {
+            "classe": "grav",
+            "texto": "força 1",
+            "direcao": "gravidade",
+            "extra": 0.5,
+            "t_in": 0.5,
+            "t_out": 4.0,
+            "dy": -24
+          }
+        ],
+        "tipo": "orbita",
+        "angulo": "close"
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "<grandeza 1>",
+          "valor": 3660,
+          "sufixo": " km/h",
+          "casas": 0,
+          "t_inicio": 0.4,
+          "t_fim": 1.5
+        }
+      ],
+      "passo_storytelling": "novo_gancho",
+      "tempo_max_cena_segundos": 6
+    },
+    {
+      "id": "mecanismo_2",
+      "tipo": "3d",
+      "shot": "F",
+      "bloco": "mecanismo",
+      "titulo": "<passo 2 do mecanismo>",
+      "textos": {
+        "tarja": "CANAL 2 · <SÉRIE OU TEMA>",
+        "rodape": "<dado> · <fonte curta>",
+        "final": "<conclusão parcial>",
+        "final_html": "<conclusão <span class=\"ciano\">parcial.</span>",
+        "banner_t_inicio": 2.8
+      },
+      "motor": {
+        "tipo": "descida",
+        "descida": {
+          "modulo_ini": [
+            2.6,
+            2.5,
+            -0.5
+          ],
+          "modulo_fim": [
+            0.3,
+            -0.95,
+            -0.5
+          ],
+          "t_pouso": null,
+          "escala": 1.0
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 2.8
+        },
+        "angulo": "rasante"
+      },
+      "passo_storytelling": "o_que_esta_em_jogo",
+      "tempo_max_cena_segundos": 6
+    },
+    {
+      "id": "virada_pergunta",
+      "tipo": "3d",
+      "shot": "I",
+      "bloco": "virada",
+      "titulo": "<a pergunta que antecede a virada>",
+      "titulo_html": "<a <span class=\"destaque\">pergunta</span>",
+      "textos": {
+        "tarja": "CANAL 2 · <SÉRIE OU TEMA>",
+        "rodape": "<fonte curta>",
+        "final": "<nova interpretação>",
+        "final_html": "<nova <span class=\"amarelo\">interpretação.</span>",
+        "banner_t_inicio": 3.0
+      },
+      "motor": {
+        "universo": {
+          "orbita": {
+            "e2": [
+              0.18,
+              0.28,
+              0.18
+            ],
+            "R": 3.3,
+            "centro": [
+              -0.9,
+              -0.2,
+              0
+            ],
+            "theta_inicio": 2.4,
+            "theta_vel": -0.4,
+            "cor": 1697508,
+            "opacidade": 0.5
+          }
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 3.0
+        },
+        "tipo": "orbita",
+        "angulo": "aberto"
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "<dado da virada>",
+          "valor": 1.4,
+          "sufixo": " mm",
+          "casas": 1,
+          "t_inicio": 0.5,
+          "t_fim": 1.6
+        }
+      ],
+      "passo_storytelling": "grande_pergunta",
+      "tempo_max_cena_segundos": 6
+    },
+    {
+      "id": "virada_h3",
+      "tipo": "h3",
+      "bloco": "virada",
+      "arquivo": "clipes_h3/h3_virada.mp4",
+      "duracao_s": 6.0,
+      "titulo": "<clipe da virada>",
+      "obs": "1–2 clipes H3 no ponto de surpresa; nunca no meio de uma explicação com números",
+      "passo_storytelling": "drible",
+      "tempo_max_cena_segundos": 6,
+      "expectativa_A": "<o que o senso comum esperaria na virada>",
+      "subversao_B": "<a virada real que o clipe H3 mostra>"
+    },
+    {
+      "id": "virada_3d",
+      "tipo": "3d",
+      "shot": "G",
+      "bloco": "virada",
+      "titulo": "<a virada explicada>",
+      "titulo_html": "<a virada <span class=\"ciano\">explicada</span>",
+      "textos": {
+        "tarja": "CANAL 2 · <SÉRIE OU TEMA>",
+        "rodape": "<fonte curta>",
+        "final": "<nova interpretação>",
+        "final_html": "<nova <span class=\"amarelo\">interpretação.</span>",
+        "banner_t_inicio": 3.0
+      },
+      "motor": {
+        "universo": {
+          "orbita": {
+            "e2": [
+              0.18,
+              0.28,
+              0.18
+            ],
+            "R": 3.3,
+            "centro": [
+              -0.9,
+              -0.2,
+              0
+            ],
+            "theta_inicio": 2.4,
+            "theta_vel": -0.4,
+            "cor": 1697508,
+            "opacidade": 0.5
+          }
+        },
+        "overlay": {
+          "modo": "banner",
+          "banner_t_inicio": 3.0
+        },
+        "tipo": "orbita"
+      },
+      "numeros_animados": [
+        {
+          "id": "n1",
+          "rotulo": "<dado da virada>",
+          "valor": 1.4,
+          "sufixo": " mm",
+          "casas": 1,
+          "t_inicio": 0.5,
+          "t_fim": 1.6
+        }
+      ],
+      "passo_storytelling": "novo_gancho",
+      "tempo_max_cena_segundos": 6
+    },
+    {
+      "id": "conclusao_3d",
+      "tipo": "3d",
+      "shot": "H",
+      "bloco": "conclusao",
+      "titulo": "<resumo em uma frase>",
+      "chamada": "<pergunta para os comentários>",
+      "textos": {
+        "tarja": "CANAL 2 · <SÉRIE OU TEMA>",
+        "rodape": "fontes e contas na descrição"
+      },
+      "motor": {
+        "tipo": "superficie",
+        "superficie": {
+          "astronautas": [
+            {
+              "pos": [
+                -0.6,
+                -1.62,
+                0
+              ],
+              "escala": 1.1,
+              "aceno": true
+            }
+          ],
+          "modulo": {
+            "pos": [
+              2.4,
+              -1.05,
+              -1.8
+            ],
+            "escala": 0.9,
+            "rot_y": -0.4
+          }
+        },
+        "overlay": {
+          "modo": "legenda",
+          "legenda_janela": [
+            0.4,
+            null,
+            0.35
+          ]
+        }
+      },
+      "passo_storytelling": "o_que_esta_em_jogo",
+      "tempo_max_cena_segundos": 6
+    }
+  ],
+  "narracao": [
+    {
+      "id": "g1",
+      "cena_id": "gancho_h3",
+      "texto": "<gancho: pergunta ou afirmação surpreendente, dita nos primeiros segundos>",
+      "arquivo": "audio/g1.mp3"
+    },
+    {
+      "id": "g2",
+      "cena_id": "gancho_3d",
+      "texto": "<o que o vídeo vai mostrar e por que importa>",
+      "arquivo": "audio/g2.mp3"
+    },
+    {
+      "id": "g3",
+      "cena_id": "gancho_3d",
+      "texto": "<promessa concreta: 'em X minutos você vai entender Y'>",
+      "arquivo": "audio/g3.mp3"
+    },
+    {
+      "id": "c1",
+      "cena_id": "contexto_3d",
+      "texto": "<contexto: onde isso aparece no mundo real>",
+      "arquivo": "audio/c1.mp3"
+    },
+    {
+      "id": "c2",
+      "cena_id": "contexto_3d",
+      "texto": "<o número de contexto, com a fonte dita de forma natural>",
+      "arquivo": "audio/c2.mp3"
+    },
+    {
+      "id": "m1",
+      "cena_id": "mecanismo_1",
+      "texto": "<primeiro passo do mecanismo>",
+      "arquivo": "audio/m1.mp3"
+    },
+    {
+      "id": "m2",
+      "cena_id": "mecanismo_1",
+      "texto": "<segundo passo, ligando ao número do card>",
+      "arquivo": "audio/m2.mp3"
+    },
+    {
+      "id": "m3",
+      "cena_id": "mecanismo_2",
+      "texto": "<terceiro passo, com a analogia>",
+      "arquivo": "audio/m3.mp3"
+    },
+    {
+      "id": "v1",
+      "cena_id": "virada_h3",
+      "texto": "<a virada, curta, durante o clipe H3>",
+      "arquivo": "audio/v1.mp3"
+    },
+    {
+      "id": "v2",
+      "cena_id": "virada_3d",
+      "texto": "<por que a virada acontece>",
+      "arquivo": "audio/v2.mp3"
+    },
+    {
+      "id": "v3",
+      "cena_id": "virada_3d",
+      "texto": "<o que isso muda na forma de ver o problema>",
+      "arquivo": "audio/v3.mp3"
+    },
+    {
+      "id": "f1",
+      "cena_id": "conclusao_3d",
+      "texto": "<resumo em três frases>",
+      "arquivo": "audio/f1.mp3"
+    },
+    {
+      "id": "f2",
+      "cena_id": "conclusao_3d",
+      "texto": "<pergunta para os comentários e chamada para o próximo vídeo>",
+      "arquivo": "audio/f2.mp3"
+    }
+  ],
+  "musica": {
+    "arquivo": "audio/musica.wav",
+    "volume": 0.16,
+    "duracao_s": 0,
+    "descricao": "leito sintetizado em Lá menor, 100 bpm (gerado por gerar_audio.py; duracao_s recalculada)"
+  }
+}

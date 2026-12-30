@@ -1,0 +1,13 @@
+{
+  "tag": "CANAL2_H3_SANGUE",
+  "pid": 2764,
+  "success": true,
+  "generated_files": [
+    "C:\\pinokio\\api\\wan2gp-amd\\app\\outputs\\2026-12-30-13h26m57s_seed9301_integrated_multimodal_description Stylized 3D ani.mp4"
+  ],
+  "errors": [],
+  "cancelled": false,
+  "elapsed_total_s": 212.1,
+  "elapsed_submit_to_done_s": 202.8,
+  "finished_at": "2026-12-30T13:26:59"
+}

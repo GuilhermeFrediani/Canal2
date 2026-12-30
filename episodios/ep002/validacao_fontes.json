@@ -1,0 +1,56 @@
+{
+  "arquivo": "<RAIZ_DO_PROJETO>\\episodios\\ep002\\fontes.json",
+  "ok": true,
+  "fontes": 7,
+  "afirmacoes": 11,
+  "erros": [],
+  "avisos": [
+    "afirmacoes[9] (A11): status 'a_revisar' (nao verificado)",
+    "URL F2 nao respondeu (HTTPError: HTTP Error 403: Forbidden): https://doi.org/10.1029/2024JE008834"
+  ],
+  "checagem_urls": [
+    {
+      "fonte": "F1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41557800/",
+      "http": 203,
+      "ok": true
+    },
+    {
+      "fonte": "F2",
+      "url": "https://doi.org/10.1029/2024JE008834",
+      "http": null,
+      "ok": false,
+      "erro": "HTTP Error 403: Forbidden"
+    },
+    {
+      "fonte": "F3",
+      "url": "https://science.nasa.gov/moon/facts/",
+      "http": 200,
+      "ok": true
+    },
+    {
+      "fonte": "F4",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+      "http": 200,
+      "ok": true
+    },
+    {
+      "fonte": "F7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24904162/",
+      "http": 203,
+      "ok": true
+    },
+    {
+      "fonte": "F5",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+      "http": 200,
+      "ok": true
+    },
+    {
+      "fonte": "F6",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "http": 200,
+      "ok": true
+    }
+  ]
+}

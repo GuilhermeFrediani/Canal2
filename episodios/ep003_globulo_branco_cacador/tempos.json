@@ -1,0 +1,58 @@
+{
+  "audio": {
+    "tts_s": 0.14,
+    "musica_s": 0.19,
+    "total_s": 0.33
+  },
+  "cena_3d": {
+    "frames_C": 129,
+    "segundos_C": 6.94,
+    "frames_D": 195,
+    "segundos_D": 9.91,
+    "frames_E": 144,
+    "segundos_E": 7.1,
+    "frames_F": 173,
+    "segundos_F": 8.56,
+    "frames_G": 173,
+    "segundos_G": 7.92,
+    "frames_H": 158,
+    "segundos_H": 6.27,
+    "total_segundos": 49.7
+  },
+  "h3": {
+    "wallclock_s": 425.5,
+    "efetivo_submit_ate_mp4_s": 406.8,
+    "total_processo_s": 425.5,
+    "inicio": "13:27:04",
+    "fim": "13:30:48",
+    "vram_reservada_max_mb": 3374.0,
+    "frames_gerados": 158,
+    "duracao_gerada_s": 6.683,
+    "n_clipes_ok": 2,
+    "nota": "2 clipes em clipes_h3; tempos agregados dos 2 summaries com sucesso (wallclock_s = soma de elapsed_total_s); frames/duracao abaixo sao do primeiro clipe"
+  },
+  "montagem": {
+    "seg_h3_0": 0.77,
+    "fonte_C": "clipes_3d",
+    "seg_h3_2": 0.91,
+    "fonte_D": "clipes_3d",
+    "fonte_E": "clipes_3d",
+    "fonte_F": "clipes_3d",
+    "fonte_G": "clipes_3d",
+    "fonte_H": "clipes_3d",
+    "concat_audio_mux": 0.67,
+    "duracao_final_s": 41.9,
+    "tamanho_final_mb": 56.34,
+    "etapas_soma_s": 2.35
+  },
+  "parede": {
+    "audio_inicio_aprox": "13:31:06",
+    "h3_inicio": "13:27:04",
+    "h3_fim": "13:30:48",
+    "final_mp4_gravado": "13:33:01",
+    "audio_ate_final_s": 115.2,
+    "h3_inicio_ate_final_s": 563.7,
+    "soma_etapas_em_serie_s": 477.9,
+    "soma_etapas_em_serie_min": 8.0
+  }
+}

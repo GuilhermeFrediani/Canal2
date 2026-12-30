@@ -1,0 +1,159 @@
+{
+  "data": "2026-12-29 14:45:05",
+  "maquina": {
+    "sistema": "Windows-11-10.0.26200-SP0",
+    "processador": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD"
+  },
+  "episodio": "ep001_por_que_a_lua_nao_cai",
+  "shot": "A",
+  "frames_medidos": 45,
+  "quadro_amostra": 30,
+  "chromium": "%LOCALAPPDATA%\\ms-playwright\\chromium-1260\\chrome-win64\\chrome.exe",
+  "resultados": [
+    {
+      "nome": "swiftshader",
+      "args": [
+        "--no-sandbox",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        "--disable-gpu-vsync",
+        "--use-angle=swiftshader",
+        "--enable-unsafe-swiftshader",
+        "--ignore-gpu-blocklist"
+      ],
+      "ok": true,
+      "abertura_s": 0.81,
+      "webgl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "swiftshader": true,
+      "ms_quadro_cdp_rapido": 267.16,
+      "fps_cdp_rapido": 3.74,
+      "amostra_t": 1.0,
+      "ms_page_screenshot_comum": 423.8,
+      "amostra_png": "swiftshader"
+    },
+    {
+      "nome": "gpu_d3d11",
+      "args": [
+        "--no-sandbox",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        "--disable-gpu-vsync",
+        "--enable-gpu",
+        "--enable-webgl",
+        "--ignore-gpu-blocklist",
+        "--use-gl=angle",
+        "--use-angle=d3d11",
+        "--enable-gpu-rasterization",
+        "--disable-software-rasterizer"
+      ],
+      "ok": true,
+      "abertura_s": 0.69,
+      "webgl": "ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "swiftshader": false,
+      "ms_quadro_cdp_rapido": 52.03,
+      "fps_cdp_rapido": 19.22,
+      "amostra_t": 1.0,
+      "ms_page_screenshot_comum": 210.78,
+      "fidelidade_vs_swiftshader": {
+        "media_abs": 3.0538,
+        "max_diff": 217,
+        "pct_pixels_diff": 90.7,
+        "pct_pixels_gt2": 57.2,
+        "pct_pixels_gt8": 4.54
+      },
+      "amostra_png": "gpu_d3d11"
+    },
+    {
+      "nome": "gpu_gl",
+      "args": [
+        "--no-sandbox",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        "--disable-gpu-vsync",
+        "--enable-gpu",
+        "--enable-webgl",
+        "--ignore-gpu-blocklist",
+        "--use-gl=angle",
+        "--use-angle=gl",
+        "--enable-gpu-rasterization",
+        "--disable-software-rasterizer"
+      ],
+      "ok": true,
+      "abertura_s": 0.56,
+      "webgl": "ANGLE (ATI Technologies Inc., AMD Radeon RX 9060 XT, OpenGL 4.5.0)",
+      "swiftshader": false,
+      "ms_quadro_cdp_rapido": 44.02,
+      "fps_cdp_rapido": 22.72,
+      "amostra_t": 1.0,
+      "ms_page_screenshot_comum": 204.23,
+      "fidelidade_vs_swiftshader": {
+        "media_abs": 3.0564,
+        "max_diff": 217,
+        "pct_pixels_diff": 91.08,
+        "pct_pixels_gt2": 57.27,
+        "pct_pixels_gt8": 4.55
+      },
+      "amostra_png": "gpu_gl"
+    },
+    {
+      "nome": "gpu_vulkan",
+      "args": [
+        "--no-sandbox",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        "--disable-gpu-vsync",
+        "--enable-gpu",
+        "--enable-webgl",
+        "--ignore-gpu-blocklist",
+        "--use-gl=angle",
+        "--use-angle=vulkan",
+        "--enable-gpu-rasterization",
+        "--disable-software-rasterizer"
+      ],
+      "ok": true,
+      "abertura_s": 0.44,
+      "webgl": "ANGLE (AMD, Vulkan 1.4.367 (AMD Radeon RX 9060 XT (0x00007590)), AMD proprietary driver)",
+      "swiftshader": false,
+      "ms_quadro_cdp_rapido": 44.31,
+      "fps_cdp_rapido": 22.57,
+      "amostra_t": 1.0,
+      "ms_page_screenshot_comum": 205.28,
+      "fidelidade_vs_swiftshader": {
+        "media_abs": 3.0586,
+        "max_diff": 217,
+        "pct_pixels_diff": 91.09,
+        "pct_pixels_gt2": 57.27,
+        "pct_pixels_gt8": 4.55
+      },
+      "amostra_png": "gpu_vulkan"
+    },
+    {
+      "nome": "gpu_padrao",
+      "args": [
+        "--no-sandbox",
+        "--hide-scrollbars",
+        "--force-device-scale-factor=1",
+        "--disable-gpu-vsync",
+        "--ignore-gpu-blocklist",
+        "--enable-gpu",
+        "--enable-webgl"
+      ],
+      "ok": true,
+      "abertura_s": 0.68,
+      "webgl": "ANGLE (AMD, AMD Radeon RX 9060 XT (0x00007590) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "swiftshader": false,
+      "ms_quadro_cdp_rapido": 50.46,
+      "fps_cdp_rapido": 19.82,
+      "amostra_t": 1.0,
+      "ms_page_screenshot_comum": 211.72,
+      "fidelidade_vs_swiftshader": {
+        "media_abs": 3.0538,
+        "max_diff": 217,
+        "pct_pixels_diff": 90.7,
+        "pct_pixels_gt2": 57.2,
+        "pct_pixels_gt8": 4.54
+      },
+      "amostra_png": "gpu_padrao"
+    }
+  ]
+}
